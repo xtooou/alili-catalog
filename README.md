@@ -1,56 +1,60 @@
 # alili-catalog
 
-「阿里里剪辑」的线上素材仓库。
+在线素材仓库。客户端启动时拉 `manifest.json`，点用才下载本体，本地缓存后走 `media://`。
 
-**只放数据，不放代码。** 转场算法、滤镜采样、文字渲染这些 shader 全部编译在客户端里；这里只放配置、LUT、字体、音频和缩略图。云端永远不下发可执行代码。
+CDN 根：`https://cdn.jsdelivr.net/gh/xtooou/alili-catalog@main/`
 
-## 结构
+## 目录规范
 
-```
-manifest.json              索引，客户端唯一入口
-thumb/transition/*.jpg     转场示意图
-thumb/filter/*.jpg         滤镜前后对比（上原图 / 下套 LUT）
-thumb/audio/*.png          音频波形图
-asset/lut/*.cube           调色 LUT（Adobe Cube 格式）
-asset/font/*.woff2         字体
-asset/audio/*.mp3          音效与配乐
-tools/build-catalog.mjs    生成脚本，从源素材仓批量产出以上内容
-```
+| 目录 | 条目数 | 源类型 |
+|---|---:|---|
+| `catalog/audio/` | 447 | audio-sfx |
+| `catalog/filter/` | 52 | color-lut, effect-shader |
+| `catalog/font/` | 22 | font |
+| `catalog/karaoke/` | 15 | karaoke-preset |
+| `catalog/sticker/` | 1052 | sticker-animated, sticker-static |
+| `catalog/text-style/` | 20 | fancy-style |
+| `catalog/transition/` | 34 | transition |
 
-## manifest 约定
+每个素材一个目录：`catalog/<类型>/<slug>/`，里面是主文件（统一命名）+ 可选的 `animation.json`。
+每个类型下有一份 `index.json`，列出该类型全部条目与 sha256，方便人肉核对。
+`asset/` 与 `thumb/` 是 v1 的 11 条样本及其缩略图，**保留不动**以兼容已保存的工程。
 
-```json
-{
-  "schemaVersion": 1,
-  "version": "1.0.0",
-  "base": "https://cdn.jsdelivr.net/gh/xtooou/alili-catalog@main/",
-  "items": [
-    { "id": "transition.fade", "type": "transition", "engine": "fade", "name": "淡入淡出",
-      "thumb": "thumb/transition/fade.jpg", "defaultDuration": 0.5 }
-  ]
-}
-```
+## 新增素材（3 步）
 
-- `base` + 相对路径 = 实际地址。换 CDN 只改这一处。
-- `engine` 指向**客户端已内置的渲染能力**，不是文件路径。
-- `asset` 是云端数据文件，按需下载后缓存到本地。
+1. 在对应类型下建目录并丢文件，例如 `catalog/filter/my-new-lut/filter.cube`。
+   - 目录名即素材 id 的 slug；主文件名用该类型的约定名（见下表）。
+   - 可选：在同目录放 `meta.json`，写 `{"name":"显示名","category":"分类","license":"MIT","source":"来源"}`。
+   - 不放 `meta.json` 也行，脚本会按目录名自动生成显示名。
+2. 在仓库根目录跑 `node tools/build-catalog.cjs`。
+   - 脚本会扫描 `catalog/` 里**所有**目录（含手工新增的），重算 sha256 / bytes，重建 `manifest.json`、各类型 `index.json`、`LICENSES.md`。
+   - 已有条目保持 id 与路径不变，不会重复上传。
+3. `git add -A && git commit -m "新增 XX 素材" && git push`。
+   - 大批量可用 `node tools/push-batches.cjs`，按类型分批提交推送，断了能接着跑。
 
-## 素材类型
+主文件约定名：
 
-| type | engine | 下发内容 | 客户端内置 |
-|---|---|---|---|
-| transition | 具体算法名 | 示意图、默认时长、参数 | 转场 shader |
-| filter | `lut` | `.cube`、对比图、强度默认值 | LUT 采样 shader |
-| font | `font` | `.woff2` | 文字渲染器 |
-| audio | `audio` | `.mp3`、波形图、时长 | 音频播放 |
+| 类型 | 主文件名 |
+|---|---|
+| transition | `shader.wgsl` |
+| filter (LUT) | `filter.cube` |
+| filter (特效) | `shader.wgsl` |
+| font | `font.woff2` |
+| audio | `sound.wav` / `sound.mp3` / 其它音频后缀 |
+| sticker | `sticker.svg` / `sticker.png` / `sticker.webp` |
+| text-style / karaoke | `preset.json` |
 
-## 更新流程
+## manifest 字段
 
-1. 改 `tools/build-catalog.mjs` 里的 `TRANSITIONS` / `FILTERS` / `AUDIOS` / `FONTS` 清单
-2. `node tools/build-catalog.mjs`
-3. 改 `manifest.json` 的 `version`
-4. commit + push，客户端下次启动比对 version 后刷新
+`id` `type` `sourceType` `engine` `name` `nameEn` `category` `thumb` `asset` `bytes` `sha256` `license` `source` `tags`。
+客户端按 `type` 分页，下载时按 `asset` 取文件并用 `sha256` 校验。
 
-## 授权
+- `transition` 的 `engine` 是渲染层已实现的 6 种引擎之一（dissolve / fade / wipe / zoom / push / spin），
+  源 WGSL 作为资产保留，客户端不编译 WGSL —— 预览与导出始终共用同一套 `render(project,t)`。
+- `filter` 的 `engine=lut` 走 GPU 3D LUT；`engine=params` 走真实调色参数。
+- `text-style` / `karaoke` 的 `engine` 是 `text-preset` / `karaoke`，命中文字预设与逐字动画。
 
-LUT 来自 YahiaAngelo/Film-Luts（MIT），转场来自 gl-transitions（MIT），音效 CC0，字体 OFL。逐条授权见各 item 的 `license` 字段。
+## 当前状态
+
+- 版本 `2.0.0`，共 **1653** 条，更新于 2026-12-03T13:50:54.436Z。
+- 源仓库 `editor-assets` 启用 1652 条，本次整理入库 1642 条，跳过 10 条（与 v1 seed 重复或源文件缺失）。
