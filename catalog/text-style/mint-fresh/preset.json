@@ -1,0 +1,40 @@
+{
+  "id": "mint-fresh",
+  "type": "fancy-style",
+  "name": "Mint Fresh",
+  "nameZh": "薄荷清新",
+  "category": "gradient",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-sans",
+    "weight": 700
+  },
+  "fill": {
+    "type": "solid",
+    "color": "#0FBF9F"
+  },
+  "stroke": {
+    "width": 0.06,
+    "color": "#FFFFFF"
+  },
+  "stroke2": {
+    "enabled": true,
+    "width": 0.02,
+    "color": "#0A7A66"
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0.04,
+    "blur": 0.1,
+    "color": "rgba(0,0,0,0.25)"
+  },
+  "background": {
+    "enabled": false
+  },
+  "italic": false,
+  "letterSpacing": 0.03,
+  "lineHeight": 1.25,
+  "units": "相对字号比例（1.0 = 一个字号高度）",
+  "license": "MIT"
+}

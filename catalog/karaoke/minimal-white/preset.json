@@ -1,0 +1,32 @@
+{
+  "id": "minimal-white",
+  "type": "karaoke-preset",
+  "name": "Minimal White",
+  "nameZh": "极简白",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-sans",
+    "weight": 400
+  },
+  "baseColor": "rgba(255,255,255,0.35)",
+  "sungColor": "rgba(255,255,255,0.85)",
+  "activeColor": "#FFFFFF",
+  "activeScale": 1.06,
+  "highlightMode": "sweep",
+  "sweep": {
+    "enabled": true,
+    "color": "#FFFFFF"
+  },
+  "stroke": {
+    "width": 0,
+    "color": "#FFFFFF"
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0.02,
+    "blur": 0.12,
+    "color": "rgba(0,0,0,0.55)"
+  },
+  "license": "MIT"
+}

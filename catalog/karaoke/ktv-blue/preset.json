@@ -1,0 +1,32 @@
+{
+  "id": "ktv-blue",
+  "type": "karaoke-preset",
+  "name": "KTV Blue",
+  "nameZh": "蓝白KTV",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-sans",
+    "weight": 700
+  },
+  "baseColor": "rgba(160,200,255,0.7)",
+  "sungColor": "#DCEBFF",
+  "activeColor": "#4DA3FF",
+  "activeScale": 1.18,
+  "highlightMode": "word",
+  "sweep": {
+    "enabled": true,
+    "color": "#9FD0FF"
+  },
+  "stroke": {
+    "width": 0.05,
+    "color": "#001B3D"
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0,
+    "blur": 0.16,
+    "color": "rgba(77,163,255,0.75)"
+  },
+  "license": "MIT"
+}

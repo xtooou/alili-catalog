@@ -1,0 +1,32 @@
+{
+  "id": "candy",
+  "type": "karaoke-preset",
+  "name": "Candy",
+  "nameZh": "糖果",
+  "enabled": true,
+  "font": {
+    "familyId": "zcool-kuaile",
+    "weight": 400
+  },
+  "baseColor": "rgba(255,255,255,0.65)",
+  "sungColor": "#FFF6B0",
+  "activeColor": "#FF8FAB",
+  "activeScale": 1.22,
+  "highlightMode": "word",
+  "sweep": {
+    "enabled": false,
+    "color": "#FFFFFF"
+  },
+  "stroke": {
+    "width": 0.06,
+    "color": "#FFFFFF"
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0.02,
+    "y": 0.04,
+    "blur": 0.1,
+    "color": "rgba(0,0,0,0.3)"
+  },
+  "license": "MIT"
+}

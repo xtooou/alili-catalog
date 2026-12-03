@@ -1,0 +1,32 @@
+{
+  "id": "ice-blue",
+  "type": "karaoke-preset",
+  "name": "Ice Blue",
+  "nameZh": "冰蓝",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-sans",
+    "weight": 700
+  },
+  "baseColor": "rgba(255,255,255,0.5)",
+  "sungColor": "#E3F6FF",
+  "activeColor": "#5FD0FF",
+  "activeScale": 1.12,
+  "highlightMode": "word",
+  "sweep": {
+    "enabled": true,
+    "color": "#B8EAFF"
+  },
+  "stroke": {
+    "width": 0.035,
+    "color": "#02202E"
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0,
+    "blur": 0.18,
+    "color": "rgba(95,208,255,0.7)"
+  },
+  "license": "MIT"
+}

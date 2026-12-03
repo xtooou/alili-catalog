@@ -1,0 +1,40 @@
+{
+  "id": "variety-yellow",
+  "type": "fancy-style",
+  "name": "Variety Yellow",
+  "nameZh": "综艺黄",
+  "category": "variety",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-sans",
+    "weight": 700
+  },
+  "fill": {
+    "type": "solid",
+    "color": "#FFF04D"
+  },
+  "stroke": {
+    "width": 0.07,
+    "color": "#1A1A1A"
+  },
+  "stroke2": {
+    "enabled": true,
+    "width": 0.02,
+    "color": "#FFFFFF"
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0.07,
+    "blur": 0.14,
+    "color": "rgba(0,0,0,0.45)"
+  },
+  "background": {
+    "enabled": false
+  },
+  "italic": false,
+  "letterSpacing": 0.02,
+  "lineHeight": 1.2,
+  "units": "相对字号比例（1.0 = 一个字号高度）",
+  "license": "MIT"
+}

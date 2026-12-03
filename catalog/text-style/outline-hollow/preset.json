@@ -1,0 +1,38 @@
+{
+  "id": "outline-hollow",
+  "type": "fancy-style",
+  "name": "Hollow Outline",
+  "nameZh": "空心描边",
+  "category": "minimal",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-sans",
+    "weight": 700
+  },
+  "fill": {
+    "type": "solid",
+    "color": "rgba(0,0,0,0)"
+  },
+  "stroke": {
+    "width": 0.03,
+    "color": "#FFFFFF"
+  },
+  "stroke2": {
+    "enabled": false
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0.02,
+    "blur": 0.12,
+    "color": "rgba(0,0,0,0.45)"
+  },
+  "background": {
+    "enabled": false
+  },
+  "italic": false,
+  "letterSpacing": 0.08,
+  "lineHeight": 1.2,
+  "units": "相对字号比例（1.0 = 一个字号高度）",
+  "license": "MIT"
+}

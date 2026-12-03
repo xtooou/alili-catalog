@@ -1,0 +1,42 @@
+{
+  "id": "sticky-note",
+  "type": "fancy-style",
+  "name": "Sticky Note",
+  "nameZh": "便利贴",
+  "category": "casual",
+  "enabled": true,
+  "font": {
+    "familyId": "zcool-xiaowei",
+    "weight": 400
+  },
+  "fill": {
+    "type": "solid",
+    "color": "#3A2E12"
+  },
+  "stroke": {
+    "width": 0,
+    "color": "#3A2E12"
+  },
+  "stroke2": {
+    "enabled": false
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0.03,
+    "y": 0.05,
+    "blur": 0.1,
+    "color": "rgba(0,0,0,0.25)"
+  },
+  "background": {
+    "enabled": true,
+    "color": "#FFE87C",
+    "radius": 0.04,
+    "paddingX": 0.34,
+    "paddingY": 0.22
+  },
+  "italic": false,
+  "letterSpacing": 0.01,
+  "lineHeight": 1.35,
+  "units": "相对字号比例（1.0 = 一个字号高度）",
+  "license": "MIT"
+}

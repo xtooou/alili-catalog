@@ -1,0 +1,32 @@
+{
+  "id": "sunset",
+  "type": "karaoke-preset",
+  "name": "Sunset",
+  "nameZh": "落日",
+  "enabled": true,
+  "font": {
+    "familyId": "montserrat",
+    "weight": 700
+  },
+  "baseColor": "rgba(255,255,255,0.55)",
+  "sungColor": "#FFE2B8",
+  "activeColor": "#FF8A3D",
+  "activeScale": 1.1,
+  "highlightMode": "sweep",
+  "sweep": {
+    "enabled": true,
+    "color": "#FFC98F"
+  },
+  "stroke": {
+    "width": 0.03,
+    "color": "#3A1200"
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0.03,
+    "blur": 0.14,
+    "color": "rgba(0,0,0,0.5)"
+  },
+  "license": "MIT"
+}

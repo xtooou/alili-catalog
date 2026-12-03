@@ -1,0 +1,32 @@
+{
+  "id": "gradient-sweep",
+  "type": "karaoke-preset",
+  "name": "Gradient Sweep",
+  "nameZh": "渐变扫光",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-sans",
+    "weight": 700
+  },
+  "baseColor": "rgba(255,255,255,0.55)",
+  "sungColor": "#FFFFFF",
+  "activeColor": "#FFE066",
+  "activeScale": 1.08,
+  "highlightMode": "sweep",
+  "sweep": {
+    "enabled": true,
+    "color": "#FFFFFF"
+  },
+  "stroke": {
+    "width": 0.035,
+    "color": "#3A2E00"
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0.02,
+    "blur": 0.1,
+    "color": "rgba(0,0,0,0.5)"
+  },
+  "license": "MIT"
+}

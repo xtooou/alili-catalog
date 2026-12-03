@@ -1,0 +1,32 @@
+{
+  "id": "retro-print",
+  "type": "karaoke-preset",
+  "name": "Retro Print",
+  "nameZh": "复古印刷",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-serif",
+    "weight": 700
+  },
+  "baseColor": "rgba(246,231,193,0.55)",
+  "sungColor": "#F6E7C1",
+  "activeColor": "#E8452F",
+  "activeScale": 1.08,
+  "highlightMode": "sweep",
+  "sweep": {
+    "enabled": true,
+    "color": "#FFD9C9"
+  },
+  "stroke": {
+    "width": 0.025,
+    "color": "#7A2E22"
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0.03,
+    "y": 0.03,
+    "blur": 0,
+    "color": "rgba(122,46,34,0.6)"
+  },
+  "license": "MIT"
+}

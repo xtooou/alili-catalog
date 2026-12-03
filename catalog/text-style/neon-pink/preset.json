@@ -1,0 +1,48 @@
+{
+  "id": "neon-pink",
+  "type": "fancy-style",
+  "name": "Neon Pink",
+  "nameZh": "霓虹粉紫",
+  "category": "cyber",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-sans",
+    "weight": 700
+  },
+  "fill": {
+    "type": "linear-gradient",
+    "angle": 90,
+    "stops": [
+      {
+        "offset": 0,
+        "color": "#FF6EC7"
+      },
+      {
+        "offset": 1,
+        "color": "#8E44FF"
+      }
+    ]
+  },
+  "stroke": {
+    "width": 0.03,
+    "color": "#1A0033"
+  },
+  "stroke2": {
+    "enabled": false
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0,
+    "blur": 0.26,
+    "color": "rgba(255,64,180,0.8)"
+  },
+  "background": {
+    "enabled": false
+  },
+  "italic": false,
+  "letterSpacing": 0.04,
+  "lineHeight": 1.2,
+  "units": "相对字号比例（1.0 = 一个字号高度）",
+  "license": "MIT"
+}

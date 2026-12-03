@@ -1,0 +1,40 @@
+{
+  "id": "retro-print",
+  "type": "fancy-style",
+  "name": "Retro Print",
+  "nameZh": "复古印刷",
+  "category": "retro",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-serif",
+    "weight": 700
+  },
+  "fill": {
+    "type": "solid",
+    "color": "#E8452F"
+  },
+  "stroke": {
+    "width": 0.05,
+    "color": "#F6E7C1"
+  },
+  "stroke2": {
+    "enabled": true,
+    "width": 0.015,
+    "color": "#7A2E22"
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0.05,
+    "y": 0.05,
+    "blur": 0,
+    "color": "rgba(122,46,34,0.55)"
+  },
+  "background": {
+    "enabled": false
+  },
+  "italic": false,
+  "letterSpacing": 0.04,
+  "lineHeight": 1.2,
+  "units": "相对字号比例（1.0 = 一个字号高度）",
+  "license": "MIT"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "comic-burst",
+  "type": "fancy-style",
+  "name": "Comic Burst",
+  "nameZh": "漫画爆炸",
+  "category": "comic",
+  "enabled": true,
+  "font": {
+    "familyId": "zcool-qingke-huangyou",
+    "weight": 400
+  },
+  "fill": {
+    "type": "solid",
+    "color": "#FFE600"
+  },
+  "stroke": {
+    "width": 0.09,
+    "color": "#111111"
+  },
+  "stroke2": {
+    "enabled": false
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0.07,
+    "y": 0.07,
+    "blur": 0,
+    "color": "#FF3B30"
+  },
+  "background": {
+    "enabled": false
+  },
+  "italic": false,
+  "letterSpacing": 0.02,
+  "lineHeight": 1.15,
+  "units": "相对字号比例（1.0 = 一个字号高度）",
+  "license": "MIT"
+}

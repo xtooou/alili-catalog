@@ -1,0 +1,111 @@
+{
+  "type": "karaoke",
+  "count": 15,
+  "items": [
+    {
+      "id": "font.bubble-pop",
+      "name": "泡泡弹跳",
+      "asset": "catalog/karaoke/bubble-pop/preset.json",
+      "sha256": "ebf8f0944009097ac68db4d33f240b587890d42f4dff601b5daa08ea4daaa0dd",
+      "license": "MIT"
+    },
+    {
+      "id": "font.candy",
+      "name": "糖果",
+      "asset": "catalog/karaoke/candy/preset.json",
+      "sha256": "e5c088ddb0b6b31d9330abde023b74c6c71bf90326506b6863248d59a673b1dd",
+      "license": "MIT"
+    },
+    {
+      "id": "font.classic-yellow",
+      "name": "经典黄",
+      "asset": "catalog/karaoke/classic-yellow/preset.json",
+      "sha256": "efb52dac7bac6bec27bb76684c8755944967d8813b834f05a3971fa7a544dec9",
+      "license": "MIT"
+    },
+    {
+      "id": "font.gold",
+      "name": "金字",
+      "asset": "catalog/karaoke/gold/preset.json",
+      "sha256": "307dae24e525637e636b1131ebd942ffa8ca04b61aaa27f7492af8ddbeac47c3",
+      "license": "MIT"
+    },
+    {
+      "id": "font.gradient-sweep",
+      "name": "渐变扫光",
+      "asset": "catalog/karaoke/gradient-sweep/preset.json",
+      "sha256": "93cbf3a9734f8a71364b1aac7d10db3ef8b7f7d68598d152afacb7b2a6ddc73c",
+      "license": "MIT"
+    },
+    {
+      "id": "font.ice-blue",
+      "name": "冰蓝",
+      "asset": "catalog/karaoke/ice-blue/preset.json",
+      "sha256": "cbe67fdfbfddb2a159e60c2b45e9ad806185913352b651375b311f0038622af8",
+      "license": "MIT"
+    },
+    {
+      "id": "font.ktv-blue",
+      "name": "蓝白KTV",
+      "asset": "catalog/karaoke/ktv-blue/preset.json",
+      "sha256": "cdb94d1c6a8566c9ddb42090dbc78dd91147312b55d2851859fe59918bd1dd13",
+      "license": "MIT"
+    },
+    {
+      "id": "font.lime-highlight",
+      "name": "荧光绿",
+      "asset": "catalog/karaoke/lime-highlight/preset.json",
+      "sha256": "bd7f703880b281f28af7ca6bbe3ca7278ed0254992d8c1f630d8cab26f4eb148",
+      "license": "MIT"
+    },
+    {
+      "id": "font.minimal-white",
+      "name": "极简白",
+      "asset": "catalog/karaoke/minimal-white/preset.json",
+      "sha256": "121cdd442dfd8197fd9cdfa80f169d24d79bd88ae88285b8c81364c555bb2c0d",
+      "license": "MIT"
+    },
+    {
+      "id": "font.mint",
+      "name": "薄荷",
+      "asset": "catalog/karaoke/mint/preset.json",
+      "sha256": "481e1669898d87f51abc831d40be9313a85d3e7032c53d88ff0a357cb0195ab5",
+      "license": "MIT"
+    },
+    {
+      "id": "font.neon-pink",
+      "name": "霓虹粉",
+      "asset": "catalog/karaoke/neon-pink/preset.json",
+      "sha256": "d1f4cd9570b3114544df99c6504e061c4f47f8e138a97dbfd93c34b225a9914c",
+      "license": "MIT"
+    },
+    {
+      "id": "font.purple-glow",
+      "name": "紫光",
+      "asset": "catalog/karaoke/purple-glow/preset.json",
+      "sha256": "84276c25ada2fa9a3e056df072e7fca4062bbb931219db4214b210a46e7871a1",
+      "license": "MIT"
+    },
+    {
+      "id": "font.red-hot",
+      "name": "红热",
+      "asset": "catalog/karaoke/red-hot/preset.json",
+      "sha256": "a1f564bc7991369456d6b637e84b977d1215401172d3cf75ee0883b47228aa20",
+      "license": "MIT"
+    },
+    {
+      "id": "font.retro-print",
+      "name": "复古印刷",
+      "asset": "catalog/karaoke/retro-print/preset.json",
+      "sha256": "88ce7f183453973209b183fddace2886051804d4f917212b17fe86f42370b2f5",
+      "license": "MIT"
+    },
+    {
+      "id": "font.sunset",
+      "name": "落日",
+      "asset": "catalog/karaoke/sunset/preset.json",
+      "sha256": "88f970fe74783860177e709a96eb3d60d30b2a5416f9a53f588b311e063d003b",
+      "license": "MIT"
+    }
+  ]
+}

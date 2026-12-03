@@ -1,0 +1,54 @@
+{
+  "id": "candy-pop",
+  "type": "fancy-style",
+  "name": "Candy Pop",
+  "nameZh": "糖果跳色",
+  "category": "playful",
+  "enabled": true,
+  "font": {
+    "familyId": "zcool-kuaile",
+    "weight": 400
+  },
+  "fill": {
+    "type": "linear-gradient",
+    "angle": 100,
+    "stops": [
+      {
+        "offset": 0,
+        "color": "#FFD166"
+      },
+      {
+        "offset": 0.5,
+        "color": "#FF8FAB"
+      },
+      {
+        "offset": 1,
+        "color": "#9BE7FF"
+      }
+    ]
+  },
+  "stroke": {
+    "width": 0.08,
+    "color": "#FFFFFF"
+  },
+  "stroke2": {
+    "enabled": true,
+    "width": 0.03,
+    "color": "#3D2B1F"
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0.02,
+    "y": 0.06,
+    "blur": 0.12,
+    "color": "rgba(0,0,0,0.35)"
+  },
+  "background": {
+    "enabled": false
+  },
+  "italic": false,
+  "letterSpacing": 0.02,
+  "lineHeight": 1.25,
+  "units": "相对字号比例（1.0 = 一个字号高度）",
+  "license": "MIT"
+}

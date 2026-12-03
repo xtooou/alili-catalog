@@ -1,0 +1,32 @@
+{
+  "id": "purple-glow",
+  "type": "karaoke-preset",
+  "name": "Purple Glow",
+  "nameZh": "紫光",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-sans",
+    "weight": 700
+  },
+  "baseColor": "rgba(255,255,255,0.55)",
+  "sungColor": "#E8DAFF",
+  "activeColor": "#9B6BFF",
+  "activeScale": 1.18,
+  "highlightMode": "word",
+  "sweep": {
+    "enabled": true,
+    "color": "#CDB4FF"
+  },
+  "stroke": {
+    "width": 0.035,
+    "color": "#1C0B3B"
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0,
+    "blur": 0.24,
+    "color": "rgba(155,107,255,0.85)"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "purple-dream",
+  "type": "fancy-style",
+  "name": "Purple Dream",
+  "nameZh": "梦幻紫",
+  "category": "gradient",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-sans",
+    "weight": 700
+  },
+  "fill": {
+    "type": "linear-gradient",
+    "angle": 120,
+    "stops": [
+      {
+        "offset": 0,
+        "color": "#C9A7FF"
+      },
+      {
+        "offset": 1,
+        "color": "#7B5CFF"
+      }
+    ]
+  },
+  "stroke": {
+    "width": 0.02,
+    "color": "#2A1B57"
+  },
+  "stroke2": {
+    "enabled": false
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0,
+    "blur": 0.28,
+    "color": "rgba(150,110,255,0.75)"
+  },
+  "background": {
+    "enabled": false
+  },
+  "italic": false,
+  "letterSpacing": 0.05,
+  "lineHeight": 1.22,
+  "units": "相对字号比例（1.0 = 一个字号高度）",
+  "license": "MIT"
+}

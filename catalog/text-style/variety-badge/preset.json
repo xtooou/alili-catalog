@@ -1,0 +1,42 @@
+{
+  "id": "variety-badge",
+  "type": "fancy-style",
+  "name": "Badge Red",
+  "nameZh": "红底白字牌",
+  "category": "variety",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-sans",
+    "weight": 700
+  },
+  "fill": {
+    "type": "solid",
+    "color": "#FFFFFF"
+  },
+  "stroke": {
+    "width": 0,
+    "color": "#FFFFFF"
+  },
+  "stroke2": {
+    "enabled": false
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0.04,
+    "blur": 0.1,
+    "color": "rgba(0,0,0,0.35)"
+  },
+  "background": {
+    "enabled": true,
+    "color": "#F5222D",
+    "radius": 0.22,
+    "paddingX": 0.36,
+    "paddingY": 0.14
+  },
+  "italic": false,
+  "letterSpacing": 0.02,
+  "lineHeight": 1.2,
+  "units": "相对字号比例（1.0 = 一个字号高度）",
+  "license": "MIT"
+}

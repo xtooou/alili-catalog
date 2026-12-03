@@ -1,0 +1,32 @@
+{
+  "id": "bubble-pop",
+  "type": "karaoke-preset",
+  "name": "Bubble Pop",
+  "nameZh": "泡泡弹跳",
+  "enabled": true,
+  "font": {
+    "familyId": "zcool-qingke-huangyou",
+    "weight": 400
+  },
+  "baseColor": "rgba(255,255,255,0.6)",
+  "sungColor": "#FFFFFF",
+  "activeColor": "#FFE066",
+  "activeScale": 1.3,
+  "highlightMode": "word",
+  "sweep": {
+    "enabled": false,
+    "color": "#FFFFFF"
+  },
+  "stroke": {
+    "width": 0.07,
+    "color": "#111111"
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0.02,
+    "y": 0.05,
+    "blur": 0.1,
+    "color": "rgba(0,0,0,0.4)"
+  },
+  "license": "MIT"
+}

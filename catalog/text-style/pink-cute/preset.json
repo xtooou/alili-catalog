@@ -1,0 +1,48 @@
+{
+  "id": "pink-cute",
+  "type": "fancy-style",
+  "name": "Pink Cute",
+  "nameZh": "少女粉",
+  "category": "playful",
+  "enabled": true,
+  "font": {
+    "familyId": "zcool-kuaile",
+    "weight": 400
+  },
+  "fill": {
+    "type": "linear-gradient",
+    "angle": 90,
+    "stops": [
+      {
+        "offset": 0,
+        "color": "#FFC2E2"
+      },
+      {
+        "offset": 1,
+        "color": "#FF7AB6"
+      }
+    ]
+  },
+  "stroke": {
+    "width": 0.07,
+    "color": "#FFFFFF"
+  },
+  "stroke2": {
+    "enabled": false
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0.02,
+    "y": 0.05,
+    "blur": 0.14,
+    "color": "rgba(255,122,182,0.5)"
+  },
+  "background": {
+    "enabled": false
+  },
+  "italic": false,
+  "letterSpacing": 0.02,
+  "lineHeight": 1.25,
+  "units": "相对字号比例（1.0 = 一个字号高度）",
+  "license": "MIT"
+}

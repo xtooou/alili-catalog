@@ -1,0 +1,38 @@
+{
+  "id": "tech-mono",
+  "type": "fancy-style",
+  "name": "Tech Mono",
+  "nameZh": "科技等宽",
+  "category": "cyber",
+  "enabled": true,
+  "font": {
+    "familyId": "oswald",
+    "weight": 700
+  },
+  "fill": {
+    "type": "solid",
+    "color": "#4DE1C1"
+  },
+  "stroke": {
+    "width": 0.01,
+    "color": "#0B2B26"
+  },
+  "stroke2": {
+    "enabled": false
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0.01,
+    "blur": 0.1,
+    "color": "rgba(77,225,193,0.6)"
+  },
+  "background": {
+    "enabled": false
+  },
+  "italic": false,
+  "letterSpacing": 0.14,
+  "lineHeight": 1.2,
+  "units": "相对字号比例（1.0 = 一个字号高度）",
+  "license": "MIT"
+}

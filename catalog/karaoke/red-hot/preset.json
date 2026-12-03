@@ -1,0 +1,32 @@
+{
+  "id": "red-hot",
+  "type": "karaoke-preset",
+  "name": "Red Hot",
+  "nameZh": "红热",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-sans",
+    "weight": 700
+  },
+  "baseColor": "rgba(255,255,255,0.6)",
+  "sungColor": "#FFD6C2",
+  "activeColor": "#FF4B2B",
+  "activeScale": 1.16,
+  "highlightMode": "word",
+  "sweep": {
+    "enabled": false,
+    "color": "#FFC2A8"
+  },
+  "stroke": {
+    "width": 0.045,
+    "color": "#3D0A00"
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0.03,
+    "blur": 0.16,
+    "color": "rgba(255,75,43,0.7)"
+  },
+  "license": "MIT"
+}

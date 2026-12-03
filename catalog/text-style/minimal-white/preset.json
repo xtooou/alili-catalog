@@ -1,0 +1,38 @@
+{
+  "id": "minimal-white",
+  "type": "fancy-style",
+  "name": "Minimal White",
+  "nameZh": "极简白",
+  "category": "minimal",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-sans",
+    "weight": 400
+  },
+  "fill": {
+    "type": "solid",
+    "color": "#FFFFFF"
+  },
+  "stroke": {
+    "width": 0,
+    "color": "#FFFFFF"
+  },
+  "stroke2": {
+    "enabled": false
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0.02,
+    "blur": 0.16,
+    "color": "rgba(0,0,0,0.5)"
+  },
+  "background": {
+    "enabled": false
+  },
+  "italic": false,
+  "letterSpacing": 0.04,
+  "lineHeight": 1.3,
+  "units": "相对字号比例（1.0 = 一个字号高度）",
+  "license": "MIT"
+}

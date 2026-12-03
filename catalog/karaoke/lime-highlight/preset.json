@@ -1,0 +1,32 @@
+{
+  "id": "lime-highlight",
+  "type": "karaoke-preset",
+  "name": "Lime Highlight",
+  "nameZh": "荧光绿",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-sans",
+    "weight": 700
+  },
+  "baseColor": "rgba(255,255,255,0.5)",
+  "sungColor": "#EAFFC7",
+  "activeColor": "#B6F534",
+  "activeScale": 1.12,
+  "highlightMode": "word",
+  "sweep": {
+    "enabled": false,
+    "color": "#D6FF8F"
+  },
+  "stroke": {
+    "width": 0.05,
+    "color": "#1A2600"
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0.03,
+    "blur": 0.1,
+    "color": "rgba(0,0,0,0.5)"
+  },
+  "license": "MIT"
+}

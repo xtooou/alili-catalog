@@ -1,0 +1,32 @@
+{
+  "id": "mint",
+  "type": "karaoke-preset",
+  "name": "Mint",
+  "nameZh": "薄荷",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-sans",
+    "weight": 700
+  },
+  "baseColor": "rgba(255,255,255,0.6)",
+  "sungColor": "#D9FFF4",
+  "activeColor": "#20C997",
+  "activeScale": 1.14,
+  "highlightMode": "word",
+  "sweep": {
+    "enabled": false,
+    "color": "#A6F2DD"
+  },
+  "stroke": {
+    "width": 0.04,
+    "color": "#033B2C"
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0.02,
+    "blur": 0.12,
+    "color": "rgba(0,0,0,0.45)"
+  },
+  "license": "MIT"
+}

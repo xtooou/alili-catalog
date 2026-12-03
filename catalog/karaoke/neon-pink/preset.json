@@ -1,0 +1,32 @@
+{
+  "id": "neon-pink",
+  "type": "karaoke-preset",
+  "name": "Neon Pink",
+  "nameZh": "霓虹粉",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-sans",
+    "weight": 700
+  },
+  "baseColor": "rgba(255,255,255,0.6)",
+  "sungColor": "#FFE3F3",
+  "activeColor": "#FF4FA3",
+  "activeScale": 1.15,
+  "highlightMode": "word",
+  "sweep": {
+    "enabled": false,
+    "color": "#FFB3D9"
+  },
+  "stroke": {
+    "width": 0.04,
+    "color": "#2A0016"
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0,
+    "blur": 0.2,
+    "color": "rgba(255,79,163,0.8)"
+  },
+  "license": "MIT"
+}

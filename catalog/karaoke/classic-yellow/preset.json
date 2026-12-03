@@ -1,0 +1,32 @@
+{
+  "id": "classic-yellow",
+  "type": "karaoke-preset",
+  "name": "Classic Yellow",
+  "nameZh": "经典黄",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-sans",
+    "weight": 700
+  },
+  "baseColor": "rgba(255,255,255,0.72)",
+  "sungColor": "#FFFFFF",
+  "activeColor": "#FFD400",
+  "activeScale": 1.12,
+  "highlightMode": "word",
+  "sweep": {
+    "enabled": false,
+    "color": "#FFFFFF"
+  },
+  "stroke": {
+    "width": 0.05,
+    "color": "#000000"
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0.03,
+    "blur": 0.08,
+    "color": "rgba(0,0,0,0.6)"
+  },
+  "license": "MIT"
+}

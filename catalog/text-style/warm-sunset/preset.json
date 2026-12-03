@@ -1,0 +1,48 @@
+{
+  "id": "warm-sunset",
+  "type": "fancy-style",
+  "name": "Warm Sunset",
+  "nameZh": "落日橘粉",
+  "category": "gradient",
+  "enabled": true,
+  "font": {
+    "familyId": "montserrat",
+    "weight": 700
+  },
+  "fill": {
+    "type": "linear-gradient",
+    "angle": 90,
+    "stops": [
+      {
+        "offset": 0,
+        "color": "#FFB347"
+      },
+      {
+        "offset": 1,
+        "color": "#FF5E7A"
+      }
+    ]
+  },
+  "stroke": {
+    "width": 0.02,
+    "color": "rgba(60,20,10,0.7)"
+  },
+  "stroke2": {
+    "enabled": false
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0.04,
+    "blur": 0.14,
+    "color": "rgba(255,94,122,0.45)"
+  },
+  "background": {
+    "enabled": false
+  },
+  "italic": false,
+  "letterSpacing": 0.03,
+  "lineHeight": 1.2,
+  "units": "相对字号比例（1.0 = 一个字号高度）",
+  "license": "MIT"
+}

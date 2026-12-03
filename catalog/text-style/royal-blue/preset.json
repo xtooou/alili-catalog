@@ -1,0 +1,42 @@
+{
+  "id": "royal-blue",
+  "type": "fancy-style",
+  "name": "Royal Blue",
+  "nameZh": "宝蓝白字",
+  "category": "variety",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-sans",
+    "weight": 700
+  },
+  "fill": {
+    "type": "solid",
+    "color": "#FFFFFF"
+  },
+  "stroke": {
+    "width": 0,
+    "color": "#FFFFFF"
+  },
+  "stroke2": {
+    "enabled": false
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0.05,
+    "blur": 0.12,
+    "color": "rgba(0,0,0,0.35)"
+  },
+  "background": {
+    "enabled": true,
+    "color": "#1D39C4",
+    "radius": 0.18,
+    "paddingX": 0.32,
+    "paddingY": 0.14
+  },
+  "italic": false,
+  "letterSpacing": 0.03,
+  "lineHeight": 1.2,
+  "units": "相对字号比例（1.0 = 一个字号高度）",
+  "license": "MIT"
+}

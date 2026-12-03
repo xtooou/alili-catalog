@@ -1,0 +1,244 @@
+{
+  "type": "transition",
+  "count": 34,
+  "items": [
+    {
+      "id": "transition.bounce",
+      "name": "弹跳切镜",
+      "asset": "catalog/transition/bounce/shader.wgsl",
+      "sha256": "ae5e65de035cb4c844cd606f6aa3c96fef11ad073b4bae4c6e3b41b4ea8fcef3",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.bow-tie",
+      "name": "领结开合",
+      "asset": "catalog/transition/bow-tie/shader.wgsl",
+      "sha256": "9fefc643fb7f8466cb2925bd5f4d2c3df8d849344435c8289bd57592f55a1a0b",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.burn-through",
+      "name": "烧穿",
+      "asset": "catalog/transition/burn-through/shader.wgsl",
+      "sha256": "b38a4e085277eb64417bf3be5812eff666ff652a7d775ed444078c05ee3c1c22",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.circle-iris",
+      "name": "圆形光圈",
+      "asset": "catalog/transition/circle-iris/shader.wgsl",
+      "sha256": "94488113778c0133a151328f971b9adb68f016e672d354de9dd80b10858bd1bd",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.circle-open",
+      "name": "圆形展开",
+      "asset": "catalog/transition/circle-open/shader.wgsl",
+      "sha256": "34fcee0af7fa42230d9c5f1c220312af4d5c1cd65770b7b1743465e09bcc978b",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.clock-wipe",
+      "name": "时钟擦除",
+      "asset": "catalog/transition/clock-wipe/shader.wgsl",
+      "sha256": "b4b75b1fece61044bcd4416ec98420834d54bc464e1ea8b7e6125c07dcf0cfa0",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.curtain-rise",
+      "name": "幕布升起",
+      "asset": "catalog/transition/curtain-rise/shader.wgsl",
+      "sha256": "47c06c45e21306e579a72b4c2156f2ea0c5a93a9ce3a1008751a8018523bfc12",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.directional-wipe",
+      "name": "定向擦除",
+      "asset": "catalog/transition/directional-wipe/shader.wgsl",
+      "sha256": "067b1dd77d589c48a1af47e7963d3b2db0700795d600adffda09885a9d11616c",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.doorway",
+      "name": "门形推进",
+      "asset": "catalog/transition/doorway/shader.wgsl",
+      "sha256": "e9475b03b90bee28dd933f214ed53baec31553f27bb70f5ef6bbe0c2629fdba8",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.dreamy-zoom",
+      "name": "梦幻缩放",
+      "asset": "catalog/transition/dreamy-zoom/shader.wgsl",
+      "sha256": "6fd6f4a9357d51e347a0f7aa0d2707975e10747cc19797ddb6d5158397ca5356",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.fade-color",
+      "name": "彩色淡入淡出",
+      "asset": "catalog/transition/fade-color/shader.wgsl",
+      "sha256": "40b19bdddac745dfdd0da10931bc480041e722e1d03d75a8ed29e71780c46b10",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.fade-grayscale",
+      "name": "灰阶淡入淡出",
+      "asset": "catalog/transition/fade-grayscale/shader.wgsl",
+      "sha256": "e7cf2c0be8bda3b9de744e6f53d74b8a4d0bf9c9fb54205fa81baaf5a6189579",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.film-burn",
+      "name": "胶片烧灼",
+      "asset": "catalog/transition/film-burn/shader.wgsl",
+      "sha256": "9b75d858a5ab4cb00ec4ccbdccea317c282e559a6eb6c2e2f30e1d105856aea0",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.film-dissolve",
+      "name": "胶片溶解",
+      "asset": "catalog/transition/film-dissolve/shader.wgsl",
+      "sha256": "c0cb06ec93b9da9c8252059bd255bab2080b41a34aee468fa341b27cdc43c532",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.glitch-displace",
+      "name": "故障错位",
+      "asset": "catalog/transition/glitch-displace/shader.wgsl",
+      "sha256": "09110926805febef53a1ebddbea0aa09e00d53637c6d1a3498f56e586e20a6e3",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.glitch-memories",
+      "name": "故障回忆",
+      "asset": "catalog/transition/glitch-memories/shader.wgsl",
+      "sha256": "55d5fb909769742d5e49881c3e78aca52be24c64fa4ec832d1565f72e71e5cb0",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.inverted-page-curl",
+      "name": "反向翻页",
+      "asset": "catalog/transition/inverted-page-curl/shader.wgsl",
+      "sha256": "b03ddbad36c96699f71afc183b7bc642c0d10cab7e300dbb72d2e8cb527180d0",
+      "license": "BSD 3 Clause"
+    },
+    {
+      "id": "transition.luminance-melt",
+      "name": "亮度溶解",
+      "asset": "catalog/transition/luminance-melt/shader.wgsl",
+      "sha256": "c44392768d9f47517c5a47eed40cca7be9eae93a9f9b89fd52bbf6db6913588e",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.morph",
+      "name": "形变过渡",
+      "asset": "catalog/transition/morph/shader.wgsl",
+      "sha256": "80d8b15b4a3144602386c7c120e2d12d3af04594e3f07c4df99f8322a10b737c",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.mosaic",
+      "name": "马赛克过渡",
+      "asset": "catalog/transition/mosaic/shader.wgsl",
+      "sha256": "2a69c50b52227c0b14be5f63eadb169bc39bb632b46268547e75ca08eee0466a",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.pixelize",
+      "name": "像素化过渡",
+      "asset": "catalog/transition/pixelize/shader.wgsl",
+      "sha256": "3f7b84fed336035c4d55a2af577b76f87ec84e7c6b7243f806d7a225c2c6bad7",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.radial-wipe",
+      "name": "径向擦除",
+      "asset": "catalog/transition/radial-wipe/shader.wgsl",
+      "sha256": "c5c998d2a0cd796197577372249a34fe79376f4c3278f6d520c543b62fd42bed",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.simple-zoom",
+      "name": "简单推近",
+      "asset": "catalog/transition/simple-zoom/shader.wgsl",
+      "sha256": "c275d99f8d04c7d12380b5ae6ea178188a106dc69a8fadab240419e9b4ad1e5b",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.slide-away-right",
+      "name": "向右滑出",
+      "asset": "catalog/transition/slide-away-right/shader.wgsl",
+      "sha256": "a8a2e3001049573e2df5d0058aa5439677ee418eaea6b84d4acd8c389a974d25",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.static-fade",
+      "name": "雪花淡出",
+      "asset": "catalog/transition/static-fade/shader.wgsl",
+      "sha256": "53dc468c08f0111bfb48c2d06ef00270018499d298e0f15a2af52664f1dc63a7",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.swirl",
+      "name": "漩涡旋转",
+      "asset": "catalog/transition/swirl/shader.wgsl",
+      "sha256": "8d887921fcf5c40b196b8e39c317d3478da3479c33250ef8434d594f0ff87747",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.vhs-tracking",
+      "name": "录像带错位",
+      "asset": "catalog/transition/vhs-tracking/shader.wgsl",
+      "sha256": "9603b6b9e5cff8db995a1898f0f87a9f02c9816c6e7d2c497276c6eab4f0caad",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.water-drop",
+      "name": "水滴涟漪",
+      "asset": "catalog/transition/water-drop/shader.wgsl",
+      "sha256": "bb0958ac38070c56276890e40aaa9dafa176f56396fc0c011cba7fd60bde314d",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.whip-pan",
+      "name": "甩镜横摇",
+      "asset": "catalog/transition/whip-pan/shader.wgsl",
+      "sha256": "bb9e5b52372f09cdd181ccfe9fef8366852291c14c8140f50f552aa6a7d5f981",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.whip-spin",
+      "name": "甩镜旋转",
+      "asset": "catalog/transition/whip-spin/shader.wgsl",
+      "sha256": "9c3ee56c9ae308ba07e0f59d91fbda3b537834ee398f372b65329f4379fedbc5",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.window-blinds",
+      "name": "百叶窗",
+      "asset": "catalog/transition/window-blinds/shader.wgsl",
+      "sha256": "45dbcb86b6cca68f970729ab2ab8ccdaa64ff3f7767253e8e7902eaf17d5277b",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.window-slices",
+      "name": "百叶切片",
+      "asset": "catalog/transition/window-slices/shader.wgsl",
+      "sha256": "4f026d48404b7500548c237538a8af3d27bcb0feb141781a5a42e9158236a3ae",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.zoom-in-circles",
+      "name": "圆形推近",
+      "asset": "catalog/transition/zoom-in-circles/shader.wgsl",
+      "sha256": "bb2ff04c6b37069446fbfc7f3a82bc4d3425d3fb6158fda3fd0af0a08edd5e9e",
+      "license": "MIT"
+    },
+    {
+      "id": "transition.zoom-in-out",
+      "name": "推拉缩放",
+      "asset": "catalog/transition/zoom-in-out/shader.wgsl",
+      "sha256": "96005594791b6300a33943950233650fcbc5e4738e4f5854c93ee30736de7e7a",
+      "license": "MIT"
+    }
+  ]
+}

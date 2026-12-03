@@ -1,0 +1,48 @@
+{
+  "id": "neon-cyan",
+  "type": "fancy-style",
+  "name": "Neon Cyan",
+  "nameZh": "赛博霓虹青",
+  "category": "cyber",
+  "enabled": true,
+  "font": {
+    "familyId": "source-han-sans",
+    "weight": 700
+  },
+  "fill": {
+    "type": "linear-gradient",
+    "angle": 90,
+    "stops": [
+      {
+        "offset": 0,
+        "color": "#7DF9FF"
+      },
+      {
+        "offset": 1,
+        "color": "#1E90FF"
+      }
+    ]
+  },
+  "stroke": {
+    "width": 0.03,
+    "color": "#04121F"
+  },
+  "stroke2": {
+    "enabled": false
+  },
+  "shadow": {
+    "enabled": true,
+    "x": 0,
+    "y": 0,
+    "blur": 0.3,
+    "color": "rgba(0,229,255,0.85)"
+  },
+  "background": {
+    "enabled": false
+  },
+  "italic": false,
+  "letterSpacing": 0.06,
+  "lineHeight": 1.2,
+  "units": "相对字号比例（1.0 = 一个字号高度）",
+  "license": "MIT"
+}
