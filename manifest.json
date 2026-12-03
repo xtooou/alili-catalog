@@ -3,7 +3,7 @@
   "name": "alili-catalog",
   "version": "2.0.0",
   "base": "https://cdn.jsdelivr.net/gh/xtooou/alili-catalog@main/",
-  "updatedAt": "2026-12-03T13:50:54.436Z",
+  "updatedAt": "2026-12-03T13:56:43.001Z",
   "generatedBy": "tools/build-catalog.cjs",
   "source": {
     "repo": "editor-assets",
@@ -12,9 +12,12 @@
   },
   "counts": {
     "transition": 37,
-    "filter": 55,
-    "font": 59,
+    "filter": 40,
+    "font": 24,
     "audio": 450,
+    "effect-shader": 15,
+    "text-style": 20,
+    "karaoke": 15,
     "sticker": 1052
   },
   "items": [
@@ -1552,8 +1555,8 @@
       "intensity": 1
     },
     {
-      "id": "filter.black-white",
-      "type": "filter",
+      "id": "effect-shader.black-white",
+      "type": "effect-shader",
       "sourceType": "effect-shader",
       "engine": "params",
       "name": "黑白",
@@ -1568,8 +1571,8 @@
       "tags": []
     },
     {
-      "id": "filter.chroma-key",
-      "type": "filter",
+      "id": "effect-shader.chroma-key",
+      "type": "effect-shader",
       "sourceType": "effect-shader",
       "engine": "params",
       "name": "绿幕色度抠像",
@@ -1584,8 +1587,8 @@
       "tags": []
     },
     {
-      "id": "filter.crt-scanlines",
-      "type": "filter",
+      "id": "effect-shader.crt-scanlines",
+      "type": "effect-shader",
       "sourceType": "effect-shader",
       "engine": "params",
       "name": "老电视扫描线",
@@ -1600,8 +1603,8 @@
       "tags": []
     },
     {
-      "id": "filter.film-grain",
-      "type": "filter",
+      "id": "effect-shader.film-grain",
+      "type": "effect-shader",
       "sourceType": "effect-shader",
       "engine": "params",
       "name": "胶片颗粒",
@@ -1616,8 +1619,8 @@
       "tags": []
     },
     {
-      "id": "filter.gaussian-blur",
-      "type": "filter",
+      "id": "effect-shader.gaussian-blur",
+      "type": "effect-shader",
       "sourceType": "effect-shader",
       "engine": "params",
       "name": "高斯模糊",
@@ -1632,8 +1635,8 @@
       "tags": []
     },
     {
-      "id": "filter.glitch",
-      "type": "filter",
+      "id": "effect-shader.glitch",
+      "type": "effect-shader",
       "sourceType": "effect-shader",
       "engine": "params",
       "name": "故障风",
@@ -1648,8 +1651,8 @@
       "tags": []
     },
     {
-      "id": "filter.invert",
-      "type": "filter",
+      "id": "effect-shader.invert",
+      "type": "effect-shader",
       "sourceType": "effect-shader",
       "engine": "params",
       "name": "反色",
@@ -1664,8 +1667,8 @@
       "tags": []
     },
     {
-      "id": "filter.mirror",
-      "type": "filter",
+      "id": "effect-shader.mirror",
+      "type": "effect-shader",
       "sourceType": "effect-shader",
       "engine": "params",
       "name": "镜像翻转",
@@ -1680,8 +1683,8 @@
       "tags": []
     },
     {
-      "id": "filter.pixelate",
-      "type": "filter",
+      "id": "effect-shader.pixelate",
+      "type": "effect-shader",
       "sourceType": "effect-shader",
       "engine": "params",
       "name": "马赛克像素化",
@@ -1696,8 +1699,8 @@
       "tags": []
     },
     {
-      "id": "filter.radial-blur",
-      "type": "filter",
+      "id": "effect-shader.radial-blur",
+      "type": "effect-shader",
       "sourceType": "effect-shader",
       "engine": "params",
       "name": "径向模糊",
@@ -1712,8 +1715,8 @@
       "tags": []
     },
     {
-      "id": "filter.rgb-split",
-      "type": "filter",
+      "id": "effect-shader.rgb-split",
+      "type": "effect-shader",
       "sourceType": "effect-shader",
       "engine": "params",
       "name": "RGB 色散分离",
@@ -1728,8 +1731,8 @@
       "tags": []
     },
     {
-      "id": "filter.sepia",
-      "type": "filter",
+      "id": "effect-shader.sepia",
+      "type": "effect-shader",
       "sourceType": "effect-shader",
       "engine": "params",
       "name": "复古棕褐",
@@ -1744,8 +1747,8 @@
       "tags": []
     },
     {
-      "id": "filter.sharpen",
-      "type": "filter",
+      "id": "effect-shader.sharpen",
+      "type": "effect-shader",
       "sourceType": "effect-shader",
       "engine": "params",
       "name": "锐化",
@@ -1760,8 +1763,8 @@
       "tags": []
     },
     {
-      "id": "filter.vignette",
-      "type": "filter",
+      "id": "effect-shader.vignette",
+      "type": "effect-shader",
       "sourceType": "effect-shader",
       "engine": "params",
       "name": "暗角",
@@ -1776,8 +1779,8 @@
       "tags": []
     },
     {
-      "id": "filter.wave",
-      "type": "filter",
+      "id": "effect-shader.wave",
+      "type": "effect-shader",
       "sourceType": "effect-shader",
       "engine": "params",
       "name": "波浪扭曲",
@@ -2232,8 +2235,8 @@
       "family": "Bebas Neue"
     },
     {
-      "id": "font.black-gold",
-      "type": "font",
+      "id": "text-style.black-gold",
+      "type": "text-style",
       "sourceType": "fancy-style",
       "engine": "text-preset",
       "name": "黑金奢牌",
@@ -2250,8 +2253,8 @@
       ]
     },
     {
-      "id": "font.candy-pop",
-      "type": "font",
+      "id": "text-style.candy-pop",
+      "type": "text-style",
       "sourceType": "fancy-style",
       "engine": "text-preset",
       "name": "糖果跳色",
@@ -2268,8 +2271,8 @@
       ]
     },
     {
-      "id": "font.comic-burst",
-      "type": "font",
+      "id": "text-style.comic-burst",
+      "type": "text-style",
       "sourceType": "fancy-style",
       "engine": "text-preset",
       "name": "漫画爆炸",
@@ -2286,8 +2289,8 @@
       ]
     },
     {
-      "id": "font.gold-title",
-      "type": "font",
+      "id": "text-style.gold-title",
+      "type": "text-style",
       "sourceType": "fancy-style",
       "engine": "text-preset",
       "name": "金字大片",
@@ -2304,8 +2307,8 @@
       ]
     },
     {
-      "id": "font.green-highlight",
-      "type": "font",
+      "id": "text-style.green-highlight",
+      "type": "text-style",
       "sourceType": "fancy-style",
       "engine": "text-preset",
       "name": "荧光笔标记",
@@ -2322,8 +2325,8 @@
       ]
     },
     {
-      "id": "font.ink-brush",
-      "type": "font",
+      "id": "text-style.ink-brush",
+      "type": "text-style",
       "sourceType": "fancy-style",
       "engine": "text-preset",
       "name": "水墨题字",
@@ -2340,8 +2343,8 @@
       ]
     },
     {
-      "id": "font.minimal-white",
-      "type": "font",
+      "id": "text-style.minimal-white",
+      "type": "text-style",
       "sourceType": "fancy-style",
       "engine": "text-preset",
       "name": "极简白",
@@ -2358,8 +2361,8 @@
       ]
     },
     {
-      "id": "font.mint-fresh",
-      "type": "font",
+      "id": "text-style.mint-fresh",
+      "type": "text-style",
       "sourceType": "fancy-style",
       "engine": "text-preset",
       "name": "薄荷清新",
@@ -2376,8 +2379,8 @@
       ]
     },
     {
-      "id": "font.neon-cyan",
-      "type": "font",
+      "id": "text-style.neon-cyan",
+      "type": "text-style",
       "sourceType": "fancy-style",
       "engine": "text-preset",
       "name": "赛博霓虹青",
@@ -2394,8 +2397,8 @@
       ]
     },
     {
-      "id": "font.neon-pink",
-      "type": "font",
+      "id": "text-style.neon-pink",
+      "type": "text-style",
       "sourceType": "fancy-style",
       "engine": "text-preset",
       "name": "霓虹粉紫",
@@ -2412,8 +2415,8 @@
       ]
     },
     {
-      "id": "font.outline-hollow",
-      "type": "font",
+      "id": "text-style.outline-hollow",
+      "type": "text-style",
       "sourceType": "fancy-style",
       "engine": "text-preset",
       "name": "空心描边",
@@ -2430,8 +2433,8 @@
       ]
     },
     {
-      "id": "font.pink-cute",
-      "type": "font",
+      "id": "text-style.pink-cute",
+      "type": "text-style",
       "sourceType": "fancy-style",
       "engine": "text-preset",
       "name": "少女粉",
@@ -2448,8 +2451,8 @@
       ]
     },
     {
-      "id": "font.purple-dream",
-      "type": "font",
+      "id": "text-style.purple-dream",
+      "type": "text-style",
       "sourceType": "fancy-style",
       "engine": "text-preset",
       "name": "梦幻紫",
@@ -2466,8 +2469,8 @@
       ]
     },
     {
-      "id": "font.retro-print",
-      "type": "font",
+      "id": "text-style.retro-print",
+      "type": "text-style",
       "sourceType": "fancy-style",
       "engine": "text-preset",
       "name": "复古印刷",
@@ -2484,8 +2487,8 @@
       ]
     },
     {
-      "id": "font.royal-blue",
-      "type": "font",
+      "id": "text-style.royal-blue",
+      "type": "text-style",
       "sourceType": "fancy-style",
       "engine": "text-preset",
       "name": "宝蓝白字",
@@ -2502,8 +2505,8 @@
       ]
     },
     {
-      "id": "font.sticky-note",
-      "type": "font",
+      "id": "text-style.sticky-note",
+      "type": "text-style",
       "sourceType": "fancy-style",
       "engine": "text-preset",
       "name": "便利贴",
@@ -2520,8 +2523,8 @@
       ]
     },
     {
-      "id": "font.tech-mono",
-      "type": "font",
+      "id": "text-style.tech-mono",
+      "type": "text-style",
       "sourceType": "fancy-style",
       "engine": "text-preset",
       "name": "科技等宽",
@@ -2538,8 +2541,8 @@
       ]
     },
     {
-      "id": "font.variety-badge",
-      "type": "font",
+      "id": "text-style.variety-badge",
+      "type": "text-style",
       "sourceType": "fancy-style",
       "engine": "text-preset",
       "name": "红底白字牌",
@@ -2556,8 +2559,8 @@
       ]
     },
     {
-      "id": "font.variety-yellow",
-      "type": "font",
+      "id": "text-style.variety-yellow",
+      "type": "text-style",
       "sourceType": "fancy-style",
       "engine": "text-preset",
       "name": "综艺黄",
@@ -2574,8 +2577,8 @@
       ]
     },
     {
-      "id": "font.warm-sunset",
-      "type": "font",
+      "id": "text-style.warm-sunset",
+      "type": "text-style",
       "sourceType": "fancy-style",
       "engine": "text-preset",
       "name": "落日橘粉",
@@ -2592,8 +2595,8 @@
       ]
     },
     {
-      "id": "font.bubble-pop",
-      "type": "font",
+      "id": "karaoke.bubble-pop",
+      "type": "karaoke",
       "sourceType": "karaoke-preset",
       "engine": "karaoke",
       "name": "泡泡弹跳",
@@ -2608,8 +2611,8 @@
       "tags": []
     },
     {
-      "id": "font.candy",
-      "type": "font",
+      "id": "karaoke.candy",
+      "type": "karaoke",
       "sourceType": "karaoke-preset",
       "engine": "karaoke",
       "name": "糖果",
@@ -2624,8 +2627,8 @@
       "tags": []
     },
     {
-      "id": "font.classic-yellow",
-      "type": "font",
+      "id": "karaoke.classic-yellow",
+      "type": "karaoke",
       "sourceType": "karaoke-preset",
       "engine": "karaoke",
       "name": "经典黄",
@@ -2640,8 +2643,8 @@
       "tags": []
     },
     {
-      "id": "font.gold",
-      "type": "font",
+      "id": "karaoke.gold",
+      "type": "karaoke",
       "sourceType": "karaoke-preset",
       "engine": "karaoke",
       "name": "金字",
@@ -2656,8 +2659,8 @@
       "tags": []
     },
     {
-      "id": "font.gradient-sweep",
-      "type": "font",
+      "id": "karaoke.gradient-sweep",
+      "type": "karaoke",
       "sourceType": "karaoke-preset",
       "engine": "karaoke",
       "name": "渐变扫光",
@@ -2672,8 +2675,8 @@
       "tags": []
     },
     {
-      "id": "font.ice-blue",
-      "type": "font",
+      "id": "karaoke.ice-blue",
+      "type": "karaoke",
       "sourceType": "karaoke-preset",
       "engine": "karaoke",
       "name": "冰蓝",
@@ -2688,8 +2691,8 @@
       "tags": []
     },
     {
-      "id": "font.ktv-blue",
-      "type": "font",
+      "id": "karaoke.ktv-blue",
+      "type": "karaoke",
       "sourceType": "karaoke-preset",
       "engine": "karaoke",
       "name": "蓝白KTV",
@@ -2704,8 +2707,8 @@
       "tags": []
     },
     {
-      "id": "font.lime-highlight",
-      "type": "font",
+      "id": "karaoke.lime-highlight",
+      "type": "karaoke",
       "sourceType": "karaoke-preset",
       "engine": "karaoke",
       "name": "荧光绿",
@@ -2720,8 +2723,8 @@
       "tags": []
     },
     {
-      "id": "font.minimal-white",
-      "type": "font",
+      "id": "karaoke.minimal-white",
+      "type": "karaoke",
       "sourceType": "karaoke-preset",
       "engine": "karaoke",
       "name": "极简白",
@@ -2736,8 +2739,8 @@
       "tags": []
     },
     {
-      "id": "font.mint",
-      "type": "font",
+      "id": "karaoke.mint",
+      "type": "karaoke",
       "sourceType": "karaoke-preset",
       "engine": "karaoke",
       "name": "薄荷",
@@ -2752,8 +2755,8 @@
       "tags": []
     },
     {
-      "id": "font.neon-pink",
-      "type": "font",
+      "id": "karaoke.neon-pink",
+      "type": "karaoke",
       "sourceType": "karaoke-preset",
       "engine": "karaoke",
       "name": "霓虹粉",
@@ -2768,8 +2771,8 @@
       "tags": []
     },
     {
-      "id": "font.purple-glow",
-      "type": "font",
+      "id": "karaoke.purple-glow",
+      "type": "karaoke",
       "sourceType": "karaoke-preset",
       "engine": "karaoke",
       "name": "紫光",
@@ -2784,8 +2787,8 @@
       "tags": []
     },
     {
-      "id": "font.red-hot",
-      "type": "font",
+      "id": "karaoke.red-hot",
+      "type": "karaoke",
       "sourceType": "karaoke-preset",
       "engine": "karaoke",
       "name": "红热",
@@ -2800,8 +2803,8 @@
       "tags": []
     },
     {
-      "id": "font.retro-print",
-      "type": "font",
+      "id": "karaoke.retro-print",
+      "type": "karaoke",
       "sourceType": "karaoke-preset",
       "engine": "karaoke",
       "name": "复古印刷",
@@ -2816,8 +2819,8 @@
       "tags": []
     },
     {
-      "id": "font.sunset",
-      "type": "font",
+      "id": "karaoke.sunset",
+      "type": "karaoke",
       "sourceType": "karaoke-preset",
       "engine": "karaoke",
       "name": "落日",

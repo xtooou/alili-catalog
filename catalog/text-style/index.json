@@ -3,140 +3,140 @@
   "count": 20,
   "items": [
     {
-      "id": "font.black-gold",
+      "id": "text-style.black-gold",
       "name": "黑金奢牌",
       "asset": "catalog/text-style/black-gold/preset.json",
       "sha256": "69d2692e05178f99938538a22ce3bc67b314c4f38bbe5115aacad266b51b0670",
       "license": "MIT"
     },
     {
-      "id": "font.candy-pop",
+      "id": "text-style.candy-pop",
       "name": "糖果跳色",
       "asset": "catalog/text-style/candy-pop/preset.json",
       "sha256": "f4c7444b2dc3053c7b43d0ef02b94b45453dceb1fa587fb6d23436dc73200a0a",
       "license": "MIT"
     },
     {
-      "id": "font.comic-burst",
+      "id": "text-style.comic-burst",
       "name": "漫画爆炸",
       "asset": "catalog/text-style/comic-burst/preset.json",
       "sha256": "6346647a2f95159ccd93eac8ac2b6ae29339cd1e0f1cc38f9d56e47329c5d5df",
       "license": "MIT"
     },
     {
-      "id": "font.gold-title",
+      "id": "text-style.gold-title",
       "name": "金字大片",
       "asset": "catalog/text-style/gold-title/preset.json",
       "sha256": "f6c239460aa05bbaa376470d12bd63434ebe24ca50c631aff674f40f48603efe",
       "license": "MIT"
     },
     {
-      "id": "font.green-highlight",
+      "id": "text-style.green-highlight",
       "name": "荧光笔标记",
       "asset": "catalog/text-style/green-highlight/preset.json",
       "sha256": "90cde515792c22908a73f279c2b43533fcc140761902ec5392b1203e09431d5e",
       "license": "MIT"
     },
     {
-      "id": "font.ink-brush",
+      "id": "text-style.ink-brush",
       "name": "水墨题字",
       "asset": "catalog/text-style/ink-brush/preset.json",
       "sha256": "33f71f98fcba9649ecb755d7726edcab459a40b820e339e9b68395877aa06140",
       "license": "MIT"
     },
     {
-      "id": "font.minimal-white",
+      "id": "text-style.minimal-white",
       "name": "极简白",
       "asset": "catalog/text-style/minimal-white/preset.json",
       "sha256": "fe210318f3681c5bcc5150204141f68a09f5ad4c6a1f58d9be4b68d374a72296",
       "license": "MIT"
     },
     {
-      "id": "font.mint-fresh",
+      "id": "text-style.mint-fresh",
       "name": "薄荷清新",
       "asset": "catalog/text-style/mint-fresh/preset.json",
       "sha256": "215be47934142ad5cd32c44764a4e5afef5a4fe0010b30f00d06cabca89dd5d3",
       "license": "MIT"
     },
     {
-      "id": "font.neon-cyan",
+      "id": "text-style.neon-cyan",
       "name": "赛博霓虹青",
       "asset": "catalog/text-style/neon-cyan/preset.json",
       "sha256": "c34c5f4a1f1cfea4c9c123fb67b79dd290fab4d4e27e4808a0eaaa13e85a5485",
       "license": "MIT"
     },
     {
-      "id": "font.neon-pink",
+      "id": "text-style.neon-pink",
       "name": "霓虹粉紫",
       "asset": "catalog/text-style/neon-pink/preset.json",
       "sha256": "d9e671c8cc9044a5adb7771fafae0530f2ca974a7f7df770b6da83034d2750dc",
       "license": "MIT"
     },
     {
-      "id": "font.outline-hollow",
+      "id": "text-style.outline-hollow",
       "name": "空心描边",
       "asset": "catalog/text-style/outline-hollow/preset.json",
       "sha256": "86bbf1ab39bfcee186e77616ef45ba093df2edccd97a16e04abdd13906695eed",
       "license": "MIT"
     },
     {
-      "id": "font.pink-cute",
+      "id": "text-style.pink-cute",
       "name": "少女粉",
       "asset": "catalog/text-style/pink-cute/preset.json",
       "sha256": "965cec8f1d4a1b809363763576699115b8e80fa14bdc4940efd0e8934f64f5e1",
       "license": "MIT"
     },
     {
-      "id": "font.purple-dream",
+      "id": "text-style.purple-dream",
       "name": "梦幻紫",
       "asset": "catalog/text-style/purple-dream/preset.json",
       "sha256": "2c2bc930846a359830f60eadbb087b9ccf1aba0ee58212ceb1235839c1d4f16b",
       "license": "MIT"
     },
     {
-      "id": "font.retro-print",
+      "id": "text-style.retro-print",
       "name": "复古印刷",
       "asset": "catalog/text-style/retro-print/preset.json",
       "sha256": "6d6cc5e7effd2b7276f0b030a7cd577c414abfdbfc3eb0c18ec7ca164dd344e3",
       "license": "MIT"
     },
     {
-      "id": "font.royal-blue",
+      "id": "text-style.royal-blue",
       "name": "宝蓝白字",
       "asset": "catalog/text-style/royal-blue/preset.json",
       "sha256": "07b60f115263ae057f481db521573c78687cd2e14d0ba97735f2176696a95d23",
       "license": "MIT"
     },
     {
-      "id": "font.sticky-note",
+      "id": "text-style.sticky-note",
       "name": "便利贴",
       "asset": "catalog/text-style/sticky-note/preset.json",
       "sha256": "cc27760307dd398c844cdea953f88245afd782fb8add0efab2fff258a81d3bdb",
       "license": "MIT"
     },
     {
-      "id": "font.tech-mono",
+      "id": "text-style.tech-mono",
       "name": "科技等宽",
       "asset": "catalog/text-style/tech-mono/preset.json",
       "sha256": "aab6ab636ce3df7c5a2153f4e0c965af0fcd1a869b3e02cd0b0be097549d5620",
       "license": "MIT"
     },
     {
-      "id": "font.variety-badge",
+      "id": "text-style.variety-badge",
       "name": "红底白字牌",
       "asset": "catalog/text-style/variety-badge/preset.json",
       "sha256": "137ba0d8f0cfd6107129bdec79e7ac438e109c7ca5b70b7084ac29431ebf1be2",
       "license": "MIT"
     },
     {
-      "id": "font.variety-yellow",
+      "id": "text-style.variety-yellow",
       "name": "综艺黄",
       "asset": "catalog/text-style/variety-yellow/preset.json",
       "sha256": "830b21c11cde9294291a913728877943e494a003608c287fe39bdc1c7645ec0c",
       "license": "MIT"
     },
     {
-      "id": "font.warm-sunset",
+      "id": "text-style.warm-sunset",
       "name": "落日橘粉",
       "asset": "catalog/text-style/warm-sunset/preset.json",
       "sha256": "5e3fa945e565d971787a4a499db85cfac70102f59ad4d34268b48d4f15ce50c1",

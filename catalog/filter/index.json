@@ -262,105 +262,105 @@
       "license": "CC-BY-4.0"
     },
     {
-      "id": "filter.black-white",
+      "id": "effect-shader.black-white",
       "name": "黑白",
       "asset": "catalog/filter/black-white/shader.wgsl",
       "sha256": "7c54c1e603ae1b868c4ffce22d8086d797dd33bcb5ad4bc9648e11b992ca5d9a",
       "license": "MIT"
     },
     {
-      "id": "filter.chroma-key",
+      "id": "effect-shader.chroma-key",
       "name": "绿幕色度抠像",
       "asset": "catalog/filter/chroma-key/shader.wgsl",
       "sha256": "43caa2836bbb03d384ec69190e6603e371b526576706b59434db2ec8f9fad0dc",
       "license": "MIT"
     },
     {
-      "id": "filter.crt-scanlines",
+      "id": "effect-shader.crt-scanlines",
       "name": "老电视扫描线",
       "asset": "catalog/filter/crt-scanlines/shader.wgsl",
       "sha256": "ac0de602c23fa3ad738bb143ba0b6458ac341109d15f020cb6f55cd1674eb023",
       "license": "MIT"
     },
     {
-      "id": "filter.film-grain",
+      "id": "effect-shader.film-grain",
       "name": "胶片颗粒",
       "asset": "catalog/filter/film-grain/shader.wgsl",
       "sha256": "eb34154aa7eacd7e66db66ed67c55e711fcb1733f3d86f82daae7213bbec2fa1",
       "license": "MIT"
     },
     {
-      "id": "filter.gaussian-blur",
+      "id": "effect-shader.gaussian-blur",
       "name": "高斯模糊",
       "asset": "catalog/filter/gaussian-blur/shader.wgsl",
       "sha256": "23a52eee0379bbe649e171f82b5310adc0753bc4a8a4cb287c41e88a6371fb5b",
       "license": "MIT"
     },
     {
-      "id": "filter.glitch",
+      "id": "effect-shader.glitch",
       "name": "故障风",
       "asset": "catalog/filter/glitch/shader.wgsl",
       "sha256": "91d0c8ccdb1b732770d3bcb1e744badf30075d6a656042d343e15025fa210642",
       "license": "MIT"
     },
     {
-      "id": "filter.invert",
+      "id": "effect-shader.invert",
       "name": "反色",
       "asset": "catalog/filter/invert/shader.wgsl",
       "sha256": "b72bd693386779c75398f80db8a51afe834292117171e59c3d1bbe3550ffce8f",
       "license": "MIT"
     },
     {
-      "id": "filter.mirror",
+      "id": "effect-shader.mirror",
       "name": "镜像翻转",
       "asset": "catalog/filter/mirror/shader.wgsl",
       "sha256": "49f848a6d92cee224c5807ee1233cc96cfb42465f44df128db78431f6cec11eb",
       "license": "MIT"
     },
     {
-      "id": "filter.pixelate",
+      "id": "effect-shader.pixelate",
       "name": "马赛克像素化",
       "asset": "catalog/filter/pixelate/shader.wgsl",
       "sha256": "22939fc6f3e7ea2f157060894ee5bba1ff57afed571b31df397d33694d0fc7c2",
       "license": "MIT"
     },
     {
-      "id": "filter.radial-blur",
+      "id": "effect-shader.radial-blur",
       "name": "径向模糊",
       "asset": "catalog/filter/radial-blur/shader.wgsl",
       "sha256": "7008b5dcc11f07aa492d843433d33e768df62e128aea09e67d7d6277822c9e94",
       "license": "MIT"
     },
     {
-      "id": "filter.rgb-split",
+      "id": "effect-shader.rgb-split",
       "name": "RGB 色散分离",
       "asset": "catalog/filter/rgb-split/shader.wgsl",
       "sha256": "1331e1e645d93dbd8445a8e7ed7408b9b0b5b5bbb4d27eaa0ebca2ec3d47260b",
       "license": "MIT"
     },
     {
-      "id": "filter.sepia",
+      "id": "effect-shader.sepia",
       "name": "复古棕褐",
       "asset": "catalog/filter/sepia/shader.wgsl",
       "sha256": "e711b2e5dcc80e1fd6752b6c8953d69626886fcf78a4f5eb485a83adc7c90be9",
       "license": "MIT"
     },
     {
-      "id": "filter.sharpen",
+      "id": "effect-shader.sharpen",
       "name": "锐化",
       "asset": "catalog/filter/sharpen/shader.wgsl",
       "sha256": "055251bb054b1e4d0e66fe8889acb8a77e6af8591083090610c8013b7f9cec2a",
       "license": "MIT"
     },
     {
-      "id": "filter.vignette",
+      "id": "effect-shader.vignette",
       "name": "暗角",
       "asset": "catalog/filter/vignette/shader.wgsl",
       "sha256": "a1857a8e99e67e8c6bfd2d4ea2f602470a6dfd0aea697c975eaba47f1537de02",
       "license": "MIT"
     },
     {
-      "id": "filter.wave",
+      "id": "effect-shader.wave",
       "name": "波浪扭曲",
       "asset": "catalog/filter/wave/shader.wgsl",
       "sha256": "6c47dc7776ac18b5d4cbaf78b8453d4bc51e60016a656060556934a1c73fd69c",

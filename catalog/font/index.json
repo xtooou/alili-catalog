@@ -1,0 +1,160 @@
+{
+  "type": "font",
+  "count": 22,
+  "items": [
+    {
+      "id": "font.source-han-sans-regular",
+      "name": "思源黑体",
+      "asset": "catalog/font/source-han-sans-regular/font.woff2",
+      "sha256": "7ec405023d9d34a137c32656cf5aa2b4e3fb1d34b9341b989a8749c0c7a3874a",
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font.source-han-sans-bold",
+      "name": "思源黑体",
+      "asset": "catalog/font/source-han-sans-bold/font.woff2",
+      "sha256": "e20aa115c5fd42d26d2e0daa04f69517978024f9d75767104eaad640f85a2253",
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font.source-han-serif-regular",
+      "name": "思源宋体",
+      "asset": "catalog/font/source-han-serif-regular/font.woff2",
+      "sha256": "065d79c04d2e940d9531d3b2cbc8ea11ae0a59052b6843710fcdaa3870984593",
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font.source-han-serif-bold",
+      "name": "思源宋体",
+      "asset": "catalog/font/source-han-serif-bold/font.woff2",
+      "sha256": "e720ee57dc2ed10a1d3a7f5838013fb6fbbbc0604690ec5c1dcc65bd22329a43",
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font.smiley-sans-oblique",
+      "name": "得意黑",
+      "asset": "catalog/font/smiley-sans-oblique/font.woff2",
+      "sha256": "4895e7a5b72753b7d4bf090581fbc4375e0ec53484944f369a584588f1eeaf08",
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font.lxgw-wenkai-medium",
+      "name": "霞鹜文楷",
+      "asset": "catalog/font/lxgw-wenkai-medium/font.woff2",
+      "sha256": "56a69cbfdd268f470a819ff8b78501e36c35a447805838c8c59042dbc5c57ecf",
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font.alibaba-puhuiti-3-regular",
+      "name": "阿里巴巴普惠体 3.0",
+      "asset": "catalog/font/alibaba-puhuiti-3-regular/font.woff2",
+      "sha256": "17b7f33cdf67d06be2b35984191dc489ad36390f14138c40295622677d754ea3",
+      "license": "Alibaba-Free-Commercial"
+    },
+    {
+      "id": "font.alibaba-puhuiti-3-bold",
+      "name": "阿里巴巴普惠体 3.0",
+      "asset": "catalog/font/alibaba-puhuiti-3-bold/font.woff2",
+      "sha256": "c4c77b00723a72a5f7eaa5c24c8fe8aec37643e72d6f5ee053f05e292e42db67",
+      "license": "Alibaba-Free-Commercial"
+    },
+    {
+      "id": "font.zcool-kuaile-regular",
+      "name": "站酷快乐体",
+      "asset": "catalog/font/zcool-kuaile-regular/font.woff2",
+      "sha256": "c6fc388b486afb363e00420540b56079561e4b46eba4c0d09a65b999bd0235e0",
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font.zcool-qingke-huangyou-regular",
+      "name": "站酷庆科黄油体",
+      "asset": "catalog/font/zcool-qingke-huangyou-regular/font.woff2",
+      "sha256": "8111c973a9c0077b47aeda0f26af4bd2972dd39930c7a51fb3c327a6526aa2f4",
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font.zcool-xiaowei-regular",
+      "name": "站酷文艺体",
+      "asset": "catalog/font/zcool-xiaowei-regular/font.woff2",
+      "sha256": "5437bdb559e47847c8c40d1640f4c50957df660eb974115cdaf923b21b2fc8d7",
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font.inter-bold",
+      "name": "Inter",
+      "asset": "catalog/font/inter-bold/font.woff2",
+      "sha256": "11ab1fcdee313bd131433f41d737fafd02a7498663eef63c13e1c4392b3b74db",
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font.montserrat-regular",
+      "name": "Montserrat",
+      "asset": "catalog/font/montserrat-regular/font.woff2",
+      "sha256": "1c65912bd3431933a4ae44fa4f3b86dc6f7b20e5891876b349b483d0a38f69c3",
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font.montserrat-bold",
+      "name": "Montserrat",
+      "asset": "catalog/font/montserrat-bold/font.woff2",
+      "sha256": "f0cedede81b840a369bc0c16ca2b50cfa2c73171003e32a1057cc81b15dd9e90",
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font.oswald-regular",
+      "name": "Oswald",
+      "asset": "catalog/font/oswald-regular/font.woff2",
+      "sha256": "7515c0f4351824a46400da9e9252dc72c0d585ca3a4f4855b8757267519b1ccb",
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font.oswald-bold",
+      "name": "Oswald",
+      "asset": "catalog/font/oswald-bold/font.woff2",
+      "sha256": "0be9954f8c434a4b4bd1a2d875995934b14a03741e8dcd6380875827ef829d1f",
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font.playfair-display-regular",
+      "name": "Playfair Display",
+      "asset": "catalog/font/playfair-display-regular/font.woff2",
+      "sha256": "63d0c5a88e6815f41b3bb03fcbc28945f36bad2eda9ffba9d14d4c170ccc34ee",
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font.playfair-display-bold",
+      "name": "Playfair Display",
+      "asset": "catalog/font/playfair-display-bold/font.woff2",
+      "sha256": "2a1484e446c8d29f3cc74f29ad1aec21ae7d5162cf80aa4e38bb2426724226c0",
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font.lora-regular",
+      "name": "Lora",
+      "asset": "catalog/font/lora-regular/font.woff2",
+      "sha256": "bb80ad5c2ce46f8cfabfc5c39dd80279c7366baeeefff7d854fdedc6fbfa6aa9",
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font.lora-bold",
+      "name": "Lora",
+      "asset": "catalog/font/lora-bold/font.woff2",
+      "sha256": "3c3b6b7ca7844198274b4573c32f7489f99cb01b51de21d6a990b120dd9922db",
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font.anton-regular",
+      "name": "Anton",
+      "asset": "catalog/font/anton-regular/font.woff2",
+      "sha256": "e261fbadf359b1387d3685b865818c2b7f650517e13016d77d21e1eb7ab7fae4",
+      "license": "OFL-1.1"
+    },
+    {
+      "id": "font.bebas-neue-regular",
+      "name": "Bebas Neue",
+      "asset": "catalog/font/bebas-neue-regular/font.woff2",
+      "sha256": "a46d885c8df55214ce6a02e1714389620a5712801a30e6b80bddfc7091d8e619",
+      "license": "OFL-1.1"
+    }
+  ]
+}

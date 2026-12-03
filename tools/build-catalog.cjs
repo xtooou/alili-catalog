@@ -32,13 +32,13 @@ const VERSION = '2.0.0';
 const MAP = {
   'transition':        { dir: 'transition',  type: 'transition', engine: 'shader-map', file: 'shader.wgsl' },
   'color-lut':         { dir: 'filter',      type: 'filter',     engine: 'lut',        file: 'filter.cube' },
-  'effect-shader':     { dir: 'filter',      type: 'filter',     engine: 'params',     file: 'shader.wgsl' },
+  'effect-shader':     { dir: 'filter',      type: 'effect-shader', engine: 'params',    file: 'shader.wgsl' },
   'font':              { dir: 'font',        type: 'font',       engine: 'font',       file: 'font.woff2' },
   'audio-sfx':         { dir: 'audio',       type: 'audio',      engine: 'audio',      file: 'sound' },
   'sticker-static':    { dir: 'sticker',     type: 'sticker',    engine: 'image',      file: 'sticker' },
   'sticker-animated':  { dir: 'sticker',     type: 'sticker',    engine: 'image',      file: 'sticker' },
-  'fancy-style':       { dir: 'text-style',  type: 'font',       engine: 'text-preset',file: 'preset.json' },
-  'karaoke-preset':    { dir: 'karaoke',     type: 'font',       engine: 'karaoke',    file: 'preset.json' },
+  'fancy-style':       { dir: 'text-style',  type: 'text-style', engine: 'text-preset',file: 'preset.json' },
+  'karaoke-preset':    { dir: 'karaoke',     type: 'karaoke',    engine: 'karaoke',    file: 'preset.json' },
 };
 
 // 36 个 WGSL 转场显式映射到渲染层已实现的 6 种引擎，保证点一下就真生效。
@@ -155,7 +155,7 @@ function main() {
   // 合并用户手工新增的目录：只要按规范丢文件进来，跑一次脚本就自动入 manifest。
   const DIR_TYPE = {
     transition: 'transition', filter: 'filter', font: 'font', audio: 'audio',
-    sticker: 'sticker', 'text-style': 'font', karaoke: 'font',
+    sticker: 'sticker', 'text-style': 'text-style', karaoke: 'karaoke',
   };
   const DIR_ENGINE = {
     transition: 'dissolve', filter: 'lut', font: 'font', audio: 'audio',
@@ -184,7 +184,7 @@ function main() {
       try { meta = JSON.parse(fs.readFileSync(path.join(d, 'meta.json'), 'utf8')); } catch (_) {}
       const mainPath = path.join(d, mainName);
       const item = {
-        id, type: DIR_TYPE[dir], sourceType: dir, engine: meta.engine || DIR_ENGINE[dir],
+        id, type: meta.type || DIR_TYPE[dir], sourceType: dir, engine: meta.engine || DIR_ENGINE[dir],
         name: meta.name || title(slug), nameEn: meta.nameEn || null,
         category: meta.category || null,
         thumb: (dir === 'sticker' || dir === 'text-style' || dir === 'karaoke') ? asset : (meta.thumb || null),
