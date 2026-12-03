@@ -1,0 +1,3135 @@
+{
+  "type": "audio",
+  "count": 447,
+  "items": [
+    {
+      "id": "audio.uisfx-arcade-connecting",
+      "name": "连接中",
+      "asset": "catalog/audio/uisfx-arcade-connecting/sound.mp3",
+      "sha256": "d917a203bd885bb57486fce00524b9097e88ce01ad4d563b28d35553156c3177",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-arcade-loading",
+      "name": "加载中",
+      "asset": "catalog/audio/uisfx-arcade-loading/sound.mp3",
+      "sha256": "9ea17ba09e1b7628cc1ff6aec8559d6a8a6ad3bb561b5bb603723adf6d2550a5",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-arcade-processing",
+      "name": "处理中",
+      "asset": "catalog/audio/uisfx-arcade-processing/sound.mp3",
+      "sha256": "a8a06fe076dadfae0c52f9eaf1b37eb748be0b6535f16825d057e798b3662072",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-arcade-recording",
+      "name": "录制中",
+      "asset": "catalog/audio/uisfx-arcade-recording/sound.mp3",
+      "sha256": "50629f43562430e0ea394ee9aaea95cfecbce6bcd7389386c7660c0242d67c24",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-arcade-scanning",
+      "name": "扫描中",
+      "asset": "catalog/audio/uisfx-arcade-scanning/sound.mp3",
+      "sha256": "176fcd1cd868375f74ef7616eec0ae34e0726e3fbd454f21629655228362f27a",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-arcade-streaming",
+      "name": "流式传输",
+      "asset": "catalog/audio/uisfx-arcade-streaming/sound.mp3",
+      "sha256": "e1b60c5ac07f93f592d4d4952c46e3c0c1a78096189a7e04c718ed2e9cde51ad",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-connecting",
+      "name": "连接中",
+      "asset": "catalog/audio/uisfx-cinematic-connecting/sound.mp3",
+      "sha256": "b39e58d5026a942c11581cc37259436fb0ea5bd7ebac1cc6fabc391028d7be15",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-loading",
+      "name": "加载中",
+      "asset": "catalog/audio/uisfx-cinematic-loading/sound.mp3",
+      "sha256": "a305126310b316f75e3e9283c24bd478b8a010677106a221ee519352462a73bf",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-processing",
+      "name": "处理中",
+      "asset": "catalog/audio/uisfx-cinematic-processing/sound.mp3",
+      "sha256": "6b622ff4919a3ac8f535f87689574f19947a9f4349c2ac9aad7a3e8add877397",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-recording",
+      "name": "录制中",
+      "asset": "catalog/audio/uisfx-cinematic-recording/sound.mp3",
+      "sha256": "cbb7b491a4ba4e6373c041fa23aa7782bc9e2f860a076b91fbd15528515bb07c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-scanning",
+      "name": "扫描中",
+      "asset": "catalog/audio/uisfx-cinematic-scanning/sound.mp3",
+      "sha256": "87e9ed41b9bf89717c3f011b41d23020bfb78c4e20c4be1756c3bf6fb77a408a",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-streaming",
+      "name": "流式传输",
+      "asset": "catalog/audio/uisfx-cinematic-streaming/sound.mp3",
+      "sha256": "cf3788f022828d1eef0e9d88e14c6d5d27924e28502436d173215179d31c68e0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-dreamy-connecting",
+      "name": "连接中",
+      "asset": "catalog/audio/uisfx-dreamy-connecting/sound.mp3",
+      "sha256": "470e6b6c5ceec98cc865819ef0f5c99d4d8e4087f9e37aa25271ddefda857485",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-dreamy-loading",
+      "name": "加载中",
+      "asset": "catalog/audio/uisfx-dreamy-loading/sound.mp3",
+      "sha256": "efb2837560b6f61532ff1defc6acd6716b7ba68095accbf005f5c2f65fc10175",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-dreamy-processing",
+      "name": "处理中",
+      "asset": "catalog/audio/uisfx-dreamy-processing/sound.mp3",
+      "sha256": "82ac6ac46088bd90efccf74f9153dc1e91ac12ec6a40a73a357e1460d2c88452",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-dreamy-recording",
+      "name": "录制中",
+      "asset": "catalog/audio/uisfx-dreamy-recording/sound.mp3",
+      "sha256": "4e3030d1fa9c4ba1b9c2d4ba08cb458772bef33d06d8720eeaa75c6250acd74d",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-dreamy-scanning",
+      "name": "扫描中",
+      "asset": "catalog/audio/uisfx-dreamy-scanning/sound.mp3",
+      "sha256": "ed79cc8929968ed0cc10c1d750d6e9321efffbd432b3acdc6d7707cc00bc063d",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-dreamy-streaming",
+      "name": "流式传输",
+      "asset": "catalog/audio/uisfx-dreamy-streaming/sound.mp3",
+      "sha256": "b2665455d4805be62460212b20fbc225effddc846a15b5b03999e7fca081b122",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-connecting",
+      "name": "连接中",
+      "asset": "catalog/audio/uisfx-glass-connecting/sound.mp3",
+      "sha256": "c61e87bc8109e561364ac5bd8c82fffaadcadc564e1d562d2cefa2541291ed75",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-loading",
+      "name": "加载中",
+      "asset": "catalog/audio/uisfx-glass-loading/sound.mp3",
+      "sha256": "1f035dd882ccd9552d2992fcb9ef7ceb65f4b5a9581f6e91a511f265fd25aa21",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-processing",
+      "name": "处理中",
+      "asset": "catalog/audio/uisfx-glass-processing/sound.mp3",
+      "sha256": "10d7386aba4723d05c518f48c049f2e187c9b8c2de33442b242eaf053341617c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-recording",
+      "name": "录制中",
+      "asset": "catalog/audio/uisfx-glass-recording/sound.mp3",
+      "sha256": "b4d3dc52a7237ac88657e8df54a8aa0ef429d384a8906bb2856d752acc2ccb91",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-scanning",
+      "name": "扫描中",
+      "asset": "catalog/audio/uisfx-glass-scanning/sound.mp3",
+      "sha256": "0f25d9fb21e3ff9f8aa03355d62d36a92f2c36d29d0a65151bbe7f3b943656aa",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-streaming",
+      "name": "流式传输",
+      "asset": "catalog/audio/uisfx-glass-streaming/sound.mp3",
+      "sha256": "5603903acc7278159a30565a6b1e40cf0309878576a6163c610e8e6593bca40f",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-mechanical-connecting",
+      "name": "连接中",
+      "asset": "catalog/audio/uisfx-mechanical-connecting/sound.mp3",
+      "sha256": "9ebc6ae0686390330caede3dd85dc09e0036c4497cbe9124b232906b87c8a7ab",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-mechanical-loading",
+      "name": "加载中",
+      "asset": "catalog/audio/uisfx-mechanical-loading/sound.mp3",
+      "sha256": "e7895cd3714ee55bd920e8b67fe00f8c409545bad2392ef6d323b7ada84da96b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-mechanical-processing",
+      "name": "处理中",
+      "asset": "catalog/audio/uisfx-mechanical-processing/sound.mp3",
+      "sha256": "94b21d78b2a907e17a41e1509b58c2c701997bd5ba41b10a23d9f113f9533b47",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-mechanical-recording",
+      "name": "录制中",
+      "asset": "catalog/audio/uisfx-mechanical-recording/sound.mp3",
+      "sha256": "84ce5edbb57ca923b0c600d06b1c56d580d57079c8f5f5c4d37e864266193225",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-mechanical-scanning",
+      "name": "扫描中",
+      "asset": "catalog/audio/uisfx-mechanical-scanning/sound.mp3",
+      "sha256": "6c8f535b09905fed4785264bc40be8fb4ea09f90237a3877d2c86ac211a54bb8",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-mechanical-streaming",
+      "name": "流式传输",
+      "asset": "catalog/audio/uisfx-mechanical-streaming/sound.mp3",
+      "sha256": "eb616690d6ebac6f5ad837fdf41e5ce26a2fca99cc4f9393d52c69cc3e1a500a",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-connecting",
+      "name": "连接中",
+      "asset": "catalog/audio/uisfx-minimal-connecting/sound.mp3",
+      "sha256": "2e50c252b244ede4215250966ac46c037212364b7032b117f186cc12143980b5",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-loading",
+      "name": "加载中",
+      "asset": "catalog/audio/uisfx-minimal-loading/sound.mp3",
+      "sha256": "9237a5856d97f7f1a2eadd7e6047b7a3357ea5273a63382fbeba64477f42722b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-processing",
+      "name": "处理中",
+      "asset": "catalog/audio/uisfx-minimal-processing/sound.mp3",
+      "sha256": "2c650df894447f4f4f7fdc7dd3dcd29c8609e9fe930617f0395e24ac7470aca0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-recording",
+      "name": "录制中",
+      "asset": "catalog/audio/uisfx-minimal-recording/sound.mp3",
+      "sha256": "6aefdd0f6ecca915aebdfbc1dffa7caf8963eef85e1164ebed943d5903b8f122",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-scanning",
+      "name": "扫描中",
+      "asset": "catalog/audio/uisfx-minimal-scanning/sound.mp3",
+      "sha256": "3884e60a8e42381917f95e604148d871b732ee46cec6e545681addcb9b34def5",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-streaming",
+      "name": "流式传输",
+      "asset": "catalog/audio/uisfx-minimal-streaming/sound.mp3",
+      "sha256": "de4dfe193af7b8908c8557ad95324d54f50ef5cc15701281c614f9b99d11501e",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-organic-connecting",
+      "name": "连接中",
+      "asset": "catalog/audio/uisfx-organic-connecting/sound.mp3",
+      "sha256": "2e13deb4119dd1211b2878d53418ff1a95245c7840b0b18529041c669e5720b5",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-organic-loading",
+      "name": "加载中",
+      "asset": "catalog/audio/uisfx-organic-loading/sound.mp3",
+      "sha256": "00e76da20f0ff6ef50d1a256bbaf79ed8ba26e9284f443a0818fca4f75da6e78",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-organic-processing",
+      "name": "处理中",
+      "asset": "catalog/audio/uisfx-organic-processing/sound.mp3",
+      "sha256": "8fa4a51517667bc34b32d80bd2da7503a6050318c8458d8fdf70eab94cbceb84",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-organic-recording",
+      "name": "录制中",
+      "asset": "catalog/audio/uisfx-organic-recording/sound.mp3",
+      "sha256": "df8bf24adf209e58ac0bae7cf68a024f7578697dd49c3650235424f4b4985023",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-organic-scanning",
+      "name": "扫描中",
+      "asset": "catalog/audio/uisfx-organic-scanning/sound.mp3",
+      "sha256": "02ad423a6271bdb6ad550deca904bd57bc23d53f6b5df7af95869fe4090697bf",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-organic-streaming",
+      "name": "流式传输",
+      "asset": "catalog/audio/uisfx-organic-streaming/sound.mp3",
+      "sha256": "1363d1a38301f80a31c926a3591340780c266c0738ea0a48b68d39f80e4974d5",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-rubber-connecting",
+      "name": "连接中",
+      "asset": "catalog/audio/uisfx-rubber-connecting/sound.mp3",
+      "sha256": "df31117802f4bb57b5b4235e63f21988b62da166eb45f8afd027704d412fdd0c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-rubber-loading",
+      "name": "加载中",
+      "asset": "catalog/audio/uisfx-rubber-loading/sound.mp3",
+      "sha256": "03995615d86c66766eeb4495fe07b3812a84839c71b0a00e0a1b2e6fc81a4dd3",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-rubber-processing",
+      "name": "处理中",
+      "asset": "catalog/audio/uisfx-rubber-processing/sound.mp3",
+      "sha256": "b08144dbb7da4fd35bf412b25e8825e7fdb7ec1667011d176b2cb84048f0b99b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-rubber-recording",
+      "name": "录制中",
+      "asset": "catalog/audio/uisfx-rubber-recording/sound.mp3",
+      "sha256": "896f66a774dbbcb2d99293c9b9767e9b6df2d12001b2fa25cee1b1449b6ff277",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-rubber-scanning",
+      "name": "扫描中",
+      "asset": "catalog/audio/uisfx-rubber-scanning/sound.mp3",
+      "sha256": "46b6079310ffb25b37362c31ee1c4b555b9786907c493a6665abb52b04eead1e",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-rubber-streaming",
+      "name": "流式传输",
+      "asset": "catalog/audio/uisfx-rubber-streaming/sound.mp3",
+      "sha256": "a3954aaeb84ef260a82ddc60e97db8b6cb3e578e7d65a449185bb61c6d94337b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-scifi-connecting",
+      "name": "连接中",
+      "asset": "catalog/audio/uisfx-scifi-connecting/sound.mp3",
+      "sha256": "d8241020fe3bf39b858c7314d5bf180468232e2d1c34de1a8494891a25cc01c1",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-scifi-loading",
+      "name": "加载中",
+      "asset": "catalog/audio/uisfx-scifi-loading/sound.mp3",
+      "sha256": "59a0300d5649ad99cb3709bf0937c32ae3f0c40726d41fc73beb3796df169de1",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-scifi-processing",
+      "name": "处理中",
+      "asset": "catalog/audio/uisfx-scifi-processing/sound.mp3",
+      "sha256": "33b4ddbdff40dd6e3f6c4266b01a10fbcbc39f9df5b8206caca5b24fae87766f",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-scifi-recording",
+      "name": "录制中",
+      "asset": "catalog/audio/uisfx-scifi-recording/sound.mp3",
+      "sha256": "55bdcdfdf1b672107033e12bf3f6c1814c80b2a66e21befc71ce6ebbb0218920",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-scifi-scanning",
+      "name": "扫描中",
+      "asset": "catalog/audio/uisfx-scifi-scanning/sound.mp3",
+      "sha256": "f68a4fc423f6438bbfd6e283b3edfbf137793453263e6f0460a8762e5596379b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-scifi-streaming",
+      "name": "流式传输",
+      "asset": "catalog/audio/uisfx-scifi-streaming/sound.mp3",
+      "sha256": "665f2ee36b648a5994623ddc705967e33cf955eeb797fd6638ea844b962138e7",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-connecting",
+      "name": "连接中",
+      "asset": "catalog/audio/uisfx-soft-connecting/sound.mp3",
+      "sha256": "bdc6259e59d6970707bb1b2096712306f1064168ab37f2c8d2482bc9a99e0209",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-loading",
+      "name": "加载中",
+      "asset": "catalog/audio/uisfx-soft-loading/sound.mp3",
+      "sha256": "dce1af3fae325f3fad539be88aba300fb3ff9b6a9a750fe60bd4e955b06e5f10",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-processing",
+      "name": "处理中",
+      "asset": "catalog/audio/uisfx-soft-processing/sound.mp3",
+      "sha256": "000d3c3803a9aa55295df80174d2b72b4abe2191ceb746f0ad446a1ab25d02ae",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-recording",
+      "name": "录制中",
+      "asset": "catalog/audio/uisfx-soft-recording/sound.mp3",
+      "sha256": "c1008e88504d392f1d5a19010bde0958d84b8545a9b4f8582afd1307fd95f618",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-scanning",
+      "name": "扫描中",
+      "asset": "catalog/audio/uisfx-soft-scanning/sound.mp3",
+      "sha256": "d9fbb2937eee92185626e746541ed0d581c00b47b0e7626dc4583a066b53573f",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-streaming",
+      "name": "流式传输",
+      "asset": "catalog/audio/uisfx-soft-streaming/sound.mp3",
+      "sha256": "d0bfb678d78a7a0c346cdaa3d187e16d5a22d01d906bda606f88badb7861a72a",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-studio-connecting",
+      "name": "连接中",
+      "asset": "catalog/audio/uisfx-studio-connecting/sound.mp3",
+      "sha256": "133bf1c559d359576adea3369a2078b5a23b3a9a5af3a76874e2aad94b7f8445",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-studio-loading",
+      "name": "加载中",
+      "asset": "catalog/audio/uisfx-studio-loading/sound.mp3",
+      "sha256": "2bbd09dfa8c1459838cbc06092d3ffa4551b6ca649b6539198d4788c69350b40",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-studio-processing",
+      "name": "处理中",
+      "asset": "catalog/audio/uisfx-studio-processing/sound.mp3",
+      "sha256": "3bc5ecadab0c4913f62b97a5e9f889684932f81d46aa3d6c3635d6de658e4ed2",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-studio-recording",
+      "name": "录制中",
+      "asset": "catalog/audio/uisfx-studio-recording/sound.mp3",
+      "sha256": "83f366fdd498e05f9e273dae0cc5ef62c2fd1510416038143bbd87592cc1f595",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-studio-scanning",
+      "name": "扫描中",
+      "asset": "catalog/audio/uisfx-studio-scanning/sound.mp3",
+      "sha256": "9126c1916186055ffc97c8ff2a5c5088c993f43be47dbabba1f54176509c74e4",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-studio-streaming",
+      "name": "流式传输",
+      "asset": "catalog/audio/uisfx-studio-streaming/sound.mp3",
+      "sha256": "4f8581b80bc3f240503148205aa6db07955657058eb94fa2e802a2f5a923363c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-zen-connecting",
+      "name": "连接中",
+      "asset": "catalog/audio/uisfx-zen-connecting/sound.mp3",
+      "sha256": "944251689918c82d57516a5f3c1de46fdd7da61988d50e448d39d74c43916683",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-zen-loading",
+      "name": "加载中",
+      "asset": "catalog/audio/uisfx-zen-loading/sound.mp3",
+      "sha256": "05903a877075bf42cc953b9706f4a0d581172bf9d488683d69d30aaf93a67028",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-zen-processing",
+      "name": "处理中",
+      "asset": "catalog/audio/uisfx-zen-processing/sound.mp3",
+      "sha256": "e5d0d4ed4437cad4c905b31ddbb338a19affa8d12079b316d6a107bc27290118",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-zen-recording",
+      "name": "录制中",
+      "asset": "catalog/audio/uisfx-zen-recording/sound.mp3",
+      "sha256": "a8ed6bf321fd54b062c15e6416933db9922c701593d1dcb71a9c8972c0d725d9",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-zen-scanning",
+      "name": "扫描中",
+      "asset": "catalog/audio/uisfx-zen-scanning/sound.mp3",
+      "sha256": "4c7645eb4a6b14c997b45eeed1283c75294264150f57925b658f062233541c26",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-zen-streaming",
+      "name": "流式传输",
+      "asset": "catalog/audio/uisfx-zen-streaming/sound.mp3",
+      "sha256": "1e7a3116d5347f674ae63efbc5d6b8af164445a60caf6f2c6c501d33e5a7df48",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.cc0-wahaha",
+      "name": "Laughter",
+      "asset": "catalog/audio/cc0-wahaha/sound.wav",
+      "sha256": "8e85fb1e61a380fed6b120557ad4f91454f5c9faf6351706274df21db7adcc15",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-pickup-ammo",
+      "name": "Ammo",
+      "asset": "catalog/audio/plinkfx-pickup-ammo/sound.wav",
+      "sha256": "b0cac7431800e14d08ad29d44a05490acd153ff2c0bf03d3b1d7f92d1af24c25",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-pickup-coin",
+      "name": "金币",
+      "asset": "catalog/audio/plinkfx-pickup-coin/sound.wav",
+      "sha256": "faa0bf80149aa7c5c8b45b53a002b15458ebcfeb7082998d463f707c2e37477c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-pickup-coin-bag",
+      "name": "一袋金币",
+      "asset": "catalog/audio/plinkfx-pickup-coin-bag/sound.wav",
+      "sha256": "aa538eb931fea57babc44cca2f8a712d4f611d8be42d5e938dbbe99506c440c6",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-pickup-coin-double",
+      "name": "双金币",
+      "asset": "catalog/audio/plinkfx-pickup-coin-double/sound.wav",
+      "sha256": "ed8dbd28cfe832ffc3e03ac25540dbff4c239bc661e912a96ca5b940e11ee3d1",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-pickup-coin-soft",
+      "name": "柔和金币",
+      "asset": "catalog/audio/plinkfx-pickup-coin-soft/sound.wav",
+      "sha256": "2a20067cafd86b4e45bdcda2aa6b1505de2da20960e9656bb4fb05df196922e7",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-pickup-eat",
+      "name": "Eat",
+      "asset": "catalog/audio/plinkfx-pickup-eat/sound.wav",
+      "sha256": "03a5e5ae6bc77df60a8728a254b6cdc7e54ee3c07d146a5c4c67ce8a4d425e0e",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-pickup-equip",
+      "name": "Equip",
+      "asset": "catalog/audio/plinkfx-pickup-equip/sound.wav",
+      "sha256": "a239251c783ce4e9b70ef015d92de4f7d1735812f0dd784201727b4e0bfc6f44",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-pickup-gem",
+      "name": "宝石",
+      "asset": "catalog/audio/plinkfx-pickup-gem/sound.wav",
+      "sha256": "3c564f18d8a3a2f1376402a5077bf155dc723488eb1873e4e1286dc6a51093ed",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-pickup-heart",
+      "name": "Heart",
+      "asset": "catalog/audio/plinkfx-pickup-heart/sound.wav",
+      "sha256": "332823c234f803538143e0de9a2f4b6e801d92ff57595b5b84a65be4e03d5d2d",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-pickup-ka-ching",
+      "name": "Ka Ching",
+      "asset": "catalog/audio/plinkfx-pickup-ka-ching/sound.wav",
+      "sha256": "f4e84d536a6f278b09bcfdeb2921d864029a7b72b5a49f1e96cb9aa8b077679e",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-pickup-key",
+      "name": "Key",
+      "asset": "catalog/audio/plinkfx-pickup-key/sound.wav",
+      "sha256": "3ed8449173352939d854e55afba6926fafd0b0e9fa38773a8456927daddb3617",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-pickup-loot-rare",
+      "name": "Loot Rare",
+      "asset": "catalog/audio/plinkfx-pickup-loot-rare/sound.wav",
+      "sha256": "f85761003b6bb60505e1acfe5791a2b93e0e7a7d7184babeb7fe84ad4e539703",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-pickup-pickup",
+      "name": "拾取",
+      "asset": "catalog/audio/plinkfx-pickup-pickup/sound.wav",
+      "sha256": "807017542f0f25d14d3bebec08ef8a31936a056a4c8b85f02448169d47459584",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-pickup-pickup-item",
+      "name": "拿起物品",
+      "asset": "catalog/audio/plinkfx-pickup-pickup-item/sound.wav",
+      "sha256": "f7b3367609612e0e9e2575bac8a625aa3597213dff4e5892eed980838f6faeb4",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-pickup-pickup-soft",
+      "name": "柔和拾取",
+      "asset": "catalog/audio/plinkfx-pickup-pickup-soft/sound.wav",
+      "sha256": "e2420d197aea2e087bbc49712d46fbb27948c693bc3cf6b8aec39562455b36eb",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-pickup-potion-drink",
+      "name": "Potion Drink",
+      "asset": "catalog/audio/plinkfx-pickup-potion-drink/sound.wav",
+      "sha256": "eee2962371eab634d3f9cdd6a6a41d64e8d979dbd30734241a4a1564d7380fc7",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-pickup-ring",
+      "name": "Ring",
+      "asset": "catalog/audio/plinkfx-pickup-ring/sound.wav",
+      "sha256": "041a0e449934d06353a9e26448fd15bb7408126aee06df993c57f1e1292219f3",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-pickup-star",
+      "name": "Star",
+      "asset": "catalog/audio/plinkfx-pickup-star/sound.wav",
+      "sha256": "2343ad95cb870f052b8bcc7624ff23bed97da727e2a6a74435ed20216501ccd5",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-pickup-xp-orb",
+      "name": "Xp Orb",
+      "asset": "catalog/audio/plinkfx-pickup-xp-orb/sound.wav",
+      "sha256": "e6559b969d82cbe54380414cc02f68af0be28680b80b21f5f7b31832bcedfc8d",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-achievement",
+      "name": "成就",
+      "asset": "catalog/audio/uisfx-cinematic-achievement/sound.mp3",
+      "sha256": "1849acdb748444fd98962d75cd4494515dc3efc91f9039823bf5e5f111970566",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-badge",
+      "name": "徽章",
+      "asset": "catalog/audio/uisfx-cinematic-badge/sound.mp3",
+      "sha256": "30f7b17102602bdb4790fe00de5f7b9cb2ccdaa7e87000ff2945e3f6e1289e2e",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-bonus",
+      "name": "额外奖励",
+      "asset": "catalog/audio/uisfx-cinematic-bonus/sound.mp3",
+      "sha256": "f748f662dbab64d15466f4ba4d5941987609bc434bf60773c18dc56931eca29e",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-checkpoint",
+      "name": "检查点",
+      "asset": "catalog/audio/uisfx-cinematic-checkpoint/sound.mp3",
+      "sha256": "d789aba2dac833b220d2dcf8edebb1ba1aee118d9cc003f8593a39e90d1b6b93",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-complete",
+      "name": "完成",
+      "asset": "catalog/audio/uisfx-cinematic-complete/sound.mp3",
+      "sha256": "40ac0201678739b09da507d7f516e1bd46fca86a48de0bbc0c4bd8e287547ce6",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-level-up",
+      "name": "升级",
+      "asset": "catalog/audio/uisfx-cinematic-level-up/sound.mp3",
+      "sha256": "36bade31a2c9fe607bf29909207d66403954c98e1062b463fabc198fc313d095",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-progress-step",
+      "name": "进度步进",
+      "asset": "catalog/audio/uisfx-cinematic-progress-step/sound.mp3",
+      "sha256": "cf931fbac2394335dbffd414f698d79d85fc5c18da955b202fa7589fc902c8db",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-queued",
+      "name": "排队中",
+      "asset": "catalog/audio/uisfx-cinematic-queued/sound.mp3",
+      "sha256": "a92449a5bb42c676b863828824bdc02f4b19298c164096f2e04f39b407b70f11",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-reward",
+      "name": "奖励",
+      "asset": "catalog/audio/uisfx-cinematic-reward/sound.mp3",
+      "sha256": "2dd49e419e10a6919a3f2568813b322b6c300a04e23936ed311c8d1b633eb7d7",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-start",
+      "name": "开始",
+      "asset": "catalog/audio/uisfx-cinematic-start/sound.mp3",
+      "sha256": "2c09071b5e4697119fb2b4947c92ea5396b0fac1739b4146e43dec3837774a79",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-stop",
+      "name": "停止",
+      "asset": "catalog/audio/uisfx-cinematic-stop/sound.mp3",
+      "sha256": "d7a57f6be3a292ce86116d35cc2f0f9e1bcb6bade359b719f5766228e5a6c522",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-streak",
+      "name": "连击",
+      "asset": "catalog/audio/uisfx-cinematic-streak/sound.mp3",
+      "sha256": "a15143915d9c983254c7cb0d49e9b2db6f2da84b246fac00411f9133fdf3dab7",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-achievement",
+      "name": "成就",
+      "asset": "catalog/audio/uisfx-glass-achievement/sound.mp3",
+      "sha256": "9451b78519ae053b6883564774dfd7c3482902fd5b3c55c2ff85812fb855e056",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-badge",
+      "name": "徽章",
+      "asset": "catalog/audio/uisfx-glass-badge/sound.mp3",
+      "sha256": "03275ff8b582bfa06423161fe6410df724e1be9389d8da1054c79d795f8a4fd6",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-bonus",
+      "name": "额外奖励",
+      "asset": "catalog/audio/uisfx-glass-bonus/sound.mp3",
+      "sha256": "c5a125dbe0e9cad5f603c42dc3691193fa681862fbb5382a1e82fd0c7133d92c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-checkpoint",
+      "name": "检查点",
+      "asset": "catalog/audio/uisfx-glass-checkpoint/sound.mp3",
+      "sha256": "520125619a342d9339925a17487e05b4ff7c974d92e24dd3b87144de6344357a",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-complete",
+      "name": "完成",
+      "asset": "catalog/audio/uisfx-glass-complete/sound.mp3",
+      "sha256": "bd26df36642386de670b4bd291a0bc072d32b95ba6e0a701e0eca690946aea56",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-level-up",
+      "name": "升级",
+      "asset": "catalog/audio/uisfx-glass-level-up/sound.mp3",
+      "sha256": "0667c62e64940c18cd19281e33f6c6e21f9754e1ed7335070815c628f6349e06",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-progress-step",
+      "name": "进度步进",
+      "asset": "catalog/audio/uisfx-glass-progress-step/sound.mp3",
+      "sha256": "e6d05507b87befff915f3584d4295ee5f510a51add091f2d633f4feb385c236c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-queued",
+      "name": "排队中",
+      "asset": "catalog/audio/uisfx-glass-queued/sound.mp3",
+      "sha256": "1daeffcf316609ba79fb3eacf6ddf667ef8a52cdf242b056bb730821a4e81d3c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-reward",
+      "name": "奖励",
+      "asset": "catalog/audio/uisfx-glass-reward/sound.mp3",
+      "sha256": "9a30e205c12c2b180bd9b0fe542f025c44c9ceaf391db4c996fc941ec184e3f8",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-start",
+      "name": "开始",
+      "asset": "catalog/audio/uisfx-glass-start/sound.mp3",
+      "sha256": "8e71f83ba492e403a41e3ccdbec0cb1818659265ebdcf2a9efe6ae04d3123e35",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-stop",
+      "name": "停止",
+      "asset": "catalog/audio/uisfx-glass-stop/sound.mp3",
+      "sha256": "7f579e5b3e017c357078a7c9e0989ba2f52514a29605eb32a44e4345a000d64f",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-streak",
+      "name": "连击",
+      "asset": "catalog/audio/uisfx-glass-streak/sound.mp3",
+      "sha256": "eb76a23ae264a514cb22a0b06ecfd544c0823816e93dca36758bb8e9e81aa8da",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-achievement",
+      "name": "成就",
+      "asset": "catalog/audio/uisfx-minimal-achievement/sound.mp3",
+      "sha256": "dd2798e38574820ac7e1b6b2ccc68a7780fd5d3fc073bd1675fca172748a4527",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-badge",
+      "name": "徽章",
+      "asset": "catalog/audio/uisfx-minimal-badge/sound.mp3",
+      "sha256": "57f838dd5dfbd97c2589258d1e3806b0334679a2a5459b298c71f9f3a6fe42fe",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-bonus",
+      "name": "额外奖励",
+      "asset": "catalog/audio/uisfx-minimal-bonus/sound.mp3",
+      "sha256": "e761df15c2a3a5e583ea6631d9d19a8b53eb7586bb3722a7343a6bc64f1dda9d",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-checkpoint",
+      "name": "检查点",
+      "asset": "catalog/audio/uisfx-minimal-checkpoint/sound.mp3",
+      "sha256": "4402b8f60e8a2372e46b17f420379bd8f358a4539c453928b93ef658e3c1455c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-complete",
+      "name": "完成",
+      "asset": "catalog/audio/uisfx-minimal-complete/sound.mp3",
+      "sha256": "d8344c35b9b17d8f87e3965409376a88d8e49fd9a8e742beede034cdc3b83fae",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-level-up",
+      "name": "升级",
+      "asset": "catalog/audio/uisfx-minimal-level-up/sound.mp3",
+      "sha256": "de8295619e886da983e9792814e70f9dd6c4b8fd32c8cb5f05cf6a7eac050637",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-progress-step",
+      "name": "进度步进",
+      "asset": "catalog/audio/uisfx-minimal-progress-step/sound.mp3",
+      "sha256": "ae9c8493e938f89053498550499db2fbf026301550771499a79b63eac1dd7b2e",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-queued",
+      "name": "排队中",
+      "asset": "catalog/audio/uisfx-minimal-queued/sound.mp3",
+      "sha256": "5a8150fef26f23310beb7152f8542a0a4e24477e10e9acc55a51636c181d7dea",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-reward",
+      "name": "奖励",
+      "asset": "catalog/audio/uisfx-minimal-reward/sound.mp3",
+      "sha256": "d734f9f1d86245bf405f0fdbfaa6526b37b424e8fcbac4e1d1ce9bc5d4d0beed",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-start",
+      "name": "开始",
+      "asset": "catalog/audio/uisfx-minimal-start/sound.mp3",
+      "sha256": "c87029e28f72553a61fe3953a888b98889a2dc2cf79b7555bb225a17028f2a4c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-stop",
+      "name": "停止",
+      "asset": "catalog/audio/uisfx-minimal-stop/sound.mp3",
+      "sha256": "738a11e86a60da16739ae7ebf630b7c03ced456ae76b5a7702ea52fb00658faa",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-streak",
+      "name": "连击",
+      "asset": "catalog/audio/uisfx-minimal-streak/sound.mp3",
+      "sha256": "a196a2cfc86e5914e1c8f37638caf0e5214ead3f4cd1b4dbcc80c8e064861812",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-achievement",
+      "name": "成就",
+      "asset": "catalog/audio/uisfx-soft-achievement/sound.mp3",
+      "sha256": "5ad7d068e3043e5ba7f1763b842de0ea7d2fb64547f32d14a635e9770769f155",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-badge",
+      "name": "徽章",
+      "asset": "catalog/audio/uisfx-soft-badge/sound.mp3",
+      "sha256": "b8a4966d0a849ae6244274fa288e2c426b42d74a5c7afe1fd00b2d3ca5b3ba52",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-bonus",
+      "name": "额外奖励",
+      "asset": "catalog/audio/uisfx-soft-bonus/sound.mp3",
+      "sha256": "133e693081656c4531358adab41e7363e2a27d01c4b1ff01c73194dba34c4834",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-checkpoint",
+      "name": "检查点",
+      "asset": "catalog/audio/uisfx-soft-checkpoint/sound.mp3",
+      "sha256": "f01f7fc002fd069f06b34617ceed207ec3f9f7cdd97c131d273e281f177be1e1",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-complete",
+      "name": "完成",
+      "asset": "catalog/audio/uisfx-soft-complete/sound.mp3",
+      "sha256": "e314e373c1c06f7aa943caea003993c1ce89702a22501c067b7beb079c48e777",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-level-up",
+      "name": "升级",
+      "asset": "catalog/audio/uisfx-soft-level-up/sound.mp3",
+      "sha256": "2ec29165999b2a714a8d5b7a5d23f6e17bae161d01a71c0e02492310d089302b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-progress-step",
+      "name": "进度步进",
+      "asset": "catalog/audio/uisfx-soft-progress-step/sound.mp3",
+      "sha256": "41d0c13b3083fc4bdc18ef145d525a4ed383d17b60ab079e95c3f907b229c4d5",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-queued",
+      "name": "排队中",
+      "asset": "catalog/audio/uisfx-soft-queued/sound.mp3",
+      "sha256": "3fff8db625ba3a5f5b0b280f9b2f4c4fd5cdd3d626a11203749c6caaefd3eb0b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-reward",
+      "name": "奖励",
+      "asset": "catalog/audio/uisfx-soft-reward/sound.mp3",
+      "sha256": "14ab982f2155d0b811b4464616a9299ad7dd8356bede66f72885050f481bc81b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-start",
+      "name": "开始",
+      "asset": "catalog/audio/uisfx-soft-start/sound.mp3",
+      "sha256": "85b39c7c519f80da32babd74c61b786491b26c581353630572e7f0ba62deb6cf",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-stop",
+      "name": "停止",
+      "asset": "catalog/audio/uisfx-soft-stop/sound.mp3",
+      "sha256": "775fddd406978d13b01c60a4b48465c3f0c2310aa1c916ace1ccd9847f2bcd46",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-streak",
+      "name": "连击",
+      "asset": "catalog/audio/uisfx-soft-streak/sound.mp3",
+      "sha256": "be914b3bc0d89dc0bc4f3d3637277e60ab9849ed8bb4c59054f96e81690040a8",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.cc0-cracker1v",
+      "name": "Cracker Big",
+      "asset": "catalog/audio/cc0-cracker1v/sound.wav",
+      "sha256": "2d320bb50fbad536fbc84e5f5281ab30d24e7baeebaa4fa00f35d8202f318fd3",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.cc0-cracker1v-stereo",
+      "name": "Cracker Big",
+      "asset": "catalog/audio/cc0-cracker1v-stereo/sound.wav",
+      "sha256": "1a509516953cfb0f63654a3e597ddf8884a203bc661bc5bf47b32019483d6446",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.cc0-cracker2",
+      "name": "Cracker Mini",
+      "asset": "catalog/audio/cc0-cracker2/sound.wav",
+      "sha256": "300fd1d03591d6b06efcf5fad4461bde2295cd269346f83cc4e0b0973afc5ef9",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.cc0-metal1",
+      "name": "Metal Rack",
+      "asset": "catalog/audio/cc0-metal1/sound.wav",
+      "sha256": "3d1f75a723cb43f34906f9d88cbe804e0ac1f9e02ac4c79a08efa080f6fcda0c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.cc0-steel1",
+      "name": "Steel Pan",
+      "asset": "catalog/audio/cc0-steel1/sound.wav",
+      "sha256": "98fb5887400b1405176f171d9c8f796f5425c1c0e7979c13ac3b947bca61aa5b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-explosion-bomb-fuse",
+      "name": "Bomb Fuse",
+      "asset": "catalog/audio/plinkfx-explosion-bomb-fuse/sound.wav",
+      "sha256": "87c754c215bfd51538716b4fd1c0c4f35aa95e80a0d486f7bfd6817cb6496e9b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-explosion-debris",
+      "name": "Debris",
+      "asset": "catalog/audio/plinkfx-explosion-debris/sound.wav",
+      "sha256": "438be6031f4c720060f3b8e610b10a4090dbb36d800949ad66756a06f8c71d35",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-explosion-explosion",
+      "name": "爆炸",
+      "asset": "catalog/audio/plinkfx-explosion-explosion/sound.wav",
+      "sha256": "95afd867ca21060dc1f95026eb596be5378bc99fbe4c6947a407d2ac4dcd92e5",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-explosion-explosion-big",
+      "name": "大爆炸",
+      "asset": "catalog/audio/plinkfx-explosion-explosion-big/sound.wav",
+      "sha256": "5f5eca674c9faafacdf2e000ec1d4ce82494a12c95b46c97c1e0974f8242aa37",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-explosion-explosion-distant",
+      "name": "Explosion Distant",
+      "asset": "catalog/audio/plinkfx-explosion-explosion-distant/sound.wav",
+      "sha256": "d89bee1523775479235744cf5a8d982f289b3c863a05dc960bf2177fe3e421f9",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-explosion-explosion-retro",
+      "name": "Explosion Retro",
+      "asset": "catalog/audio/plinkfx-explosion-explosion-retro/sound.wav",
+      "sha256": "23383345e2311a88c32b125ae4207fb9cde0be03a2b27e2cb895887a5969aa9d",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-explosion-explosion-small",
+      "name": "Explosion Small",
+      "asset": "catalog/audio/plinkfx-explosion-explosion-small/sound.wav",
+      "sha256": "89687eb7a03dd7fdc3bdda9005fbd70c4b3ae9de5b0ab6436da5603e4f17fbf6",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-explosion-firework",
+      "name": "Firework",
+      "asset": "catalog/audio/plinkfx-explosion-firework/sound.wav",
+      "sha256": "459f9b0bee7d4b6be0f4b8b4542c8c0c8932882c0bca3b797471b8e648c8f0ce",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-explosion-implosion",
+      "name": "Implosion",
+      "asset": "catalog/audio/plinkfx-explosion-implosion/sound.wav",
+      "sha256": "05a67b657d393355140f4313d08177310e60902117e0499c8fcc6f2effe02981",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-explosion-shockwave",
+      "name": "Shockwave",
+      "asset": "catalog/audio/plinkfx-explosion-shockwave/sound.wav",
+      "sha256": "a61f65397b6e2c4373f304c6250871d8cfc249d654a7a57d47af766116874082",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-hit-arrow-hit",
+      "name": "Arrow Hit",
+      "asset": "catalog/audio/plinkfx-hit-arrow-hit/sound.wav",
+      "sha256": "34f718f17cd5566ce3fefa595b398353b9892097f509fc078978f846fd03eb9d",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-hit-block",
+      "name": "Block",
+      "asset": "catalog/audio/plinkfx-hit-block/sound.wav",
+      "sha256": "791334c716b3c3eb2fb8aced7e2ff0927ad87b8c9d97e815106864201dbf8b21",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-hit-body-fall",
+      "name": "Body Fall",
+      "asset": "catalog/audio/plinkfx-hit-body-fall/sound.wav",
+      "sha256": "26c447c3cdbdf8fbdaf43d52f66c38309b4e0fdd8547ae935d52981f002508db",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-hit-bonk",
+      "name": "Bonk",
+      "asset": "catalog/audio/plinkfx-hit-bonk/sound.wav",
+      "sha256": "f072164b476d94cfd30c71a6bf7580885ca6f81cfe8d03a08dec05784f9778f9",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-hit-crit",
+      "name": "Crit",
+      "asset": "catalog/audio/plinkfx-hit-crit/sound.wav",
+      "sha256": "cf44d2603b8b6016a6cc710a1385fa9138e62dcc54f04aafbce11c7d9ae93138",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-hit-enemy-die",
+      "name": "Enemy Die",
+      "asset": "catalog/audio/plinkfx-hit-enemy-die/sound.wav",
+      "sha256": "a34d9486a4a9aa456e5a94f386c09bec00e4252581f91f97d3c1407b912daa04",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-hit-enemy-hit",
+      "name": "Enemy Hit",
+      "asset": "catalog/audio/plinkfx-hit-enemy-hit/sound.wav",
+      "sha256": "8b5be1efab1cdd8693afb38946d7e620636411cb1f827fa6b9b2e6488f3050e6",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-hit-hit",
+      "name": "击中",
+      "asset": "catalog/audio/plinkfx-hit-hit/sound.wav",
+      "sha256": "18b9b077976d8dad6b70b384e602e5b72daac1aa41d74cf9827f7f24f60f15c4",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-hit-hit-heavy",
+      "name": "Hit Heavy",
+      "asset": "catalog/audio/plinkfx-hit-hit-heavy/sound.wav",
+      "sha256": "38ee86b353598363e9b067a8dbffe275189d12f677c73337bba210854a00519b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-hit-hit-light",
+      "name": "Hit Light",
+      "asset": "catalog/audio/plinkfx-hit-hit-light/sound.wav",
+      "sha256": "fd682b725a17f5c94be178c4e60abf1f221f3c77fc382266cc6a00ef1625efa7",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-hit-hurt",
+      "name": "Hurt",
+      "asset": "catalog/audio/plinkfx-hit-hurt/sound.wav",
+      "sha256": "68bb74fd33377dea0c3cd3faed9d8d16c3c95b21f3ee98319c82aec7b3873316",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-hit-kick",
+      "name": "Kick",
+      "asset": "catalog/audio/plinkfx-hit-kick/sound.wav",
+      "sha256": "5b547fbade89fc4f632f23b7fb03fe7de1fd522fafa6d8b30de21579469a8844",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-hit-punch",
+      "name": "Punch",
+      "asset": "catalog/audio/plinkfx-hit-punch/sound.wav",
+      "sha256": "bc75199bb50a488287d56f1606ad93188cace6946f6f5e4db6e74358fc4e589a",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-hit-slap",
+      "name": "Slap",
+      "asset": "catalog/audio/plinkfx-hit-slap/sound.wav",
+      "sha256": "cbdfed289db87b0a509622f9b6cf4aa6f4e241308a4aba9cf58e1531505a6c67",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-hit-squish",
+      "name": "Squish",
+      "asset": "catalog/audio/plinkfx-hit-squish/sound.wav",
+      "sha256": "03c7efb638a12012d19d8ee5d1df66368b7e49314bfcd1df5d532dc99ed66a5c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-hit-stab",
+      "name": "Stab",
+      "asset": "catalog/audio/plinkfx-hit-stab/sound.wav",
+      "sha256": "f3a9de97dea8ec64fbe671512a0167e33b7564ec728f08a52a09279c0a29e0df",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-hit-stomp",
+      "name": "Stomp",
+      "asset": "catalog/audio/plinkfx-hit-stomp/sound.wav",
+      "sha256": "5b7e28818003d2e7e87fff18ec0dbc1b21410055c67dec50e9a9cc0a5546dade",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-hit-sword-clash",
+      "name": "Sword Clash",
+      "asset": "catalog/audio/plinkfx-hit-sword-clash/sound.wav",
+      "sha256": "7967f3d25c6e81ccf86b79525076b0363e696215cd75505e30994ce77a6f9d59",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-hit-sword-draw",
+      "name": "Sword Draw",
+      "asset": "catalog/audio/plinkfx-hit-sword-draw/sound.wav",
+      "sha256": "6c5b5386a9c61dac770847c8ac3f584fd0ff42aa80a1af3ce8a3faa1cbadbc80",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-hit-sword-hit",
+      "name": "Sword Hit",
+      "asset": "catalog/audio/plinkfx-hit-sword-hit/sound.wav",
+      "sha256": "1153ea53118de89463bb65f5eac46fd8a864aa7e3cfe8bac34e39c91ba73fe5b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-delete",
+      "name": "删除",
+      "asset": "catalog/audio/uisfx-cinematic-delete/sound.mp3",
+      "sha256": "be4d3caba5324c8f7658018e75021d11c28d7f9a3b18ebcece66c7df54f0386d",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-invalid-drop",
+      "name": "无效放置",
+      "asset": "catalog/audio/uisfx-cinematic-invalid-drop/sound.mp3",
+      "sha256": "69b022a2a2e3bb8f218f30d461d21b59123eae67e1fcaa1324aabe90b8b15066",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-delete",
+      "name": "删除",
+      "asset": "catalog/audio/uisfx-glass-delete/sound.mp3",
+      "sha256": "72de0657e124653f80328df59a8814eb29b08ee1cccfb1c402ce8b567c593853",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-invalid-drop",
+      "name": "无效放置",
+      "asset": "catalog/audio/uisfx-glass-invalid-drop/sound.mp3",
+      "sha256": "7278126e28001c8bb9b442508e4f9186bd93eb87af8c3307bf9579d83c55fb92",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-delete",
+      "name": "删除",
+      "asset": "catalog/audio/uisfx-minimal-delete/sound.mp3",
+      "sha256": "aa4144c5b74d89eac36f8fd1b209e213f58723d08003a7d4b37f195794c2dc42",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-invalid-drop",
+      "name": "无效放置",
+      "asset": "catalog/audio/uisfx-minimal-invalid-drop/sound.mp3",
+      "sha256": "d81eb20e42ebaffae6e667951adcba9ccf0ec1b7d22e960f803360be1e28fc42",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-delete",
+      "name": "删除",
+      "asset": "catalog/audio/uisfx-soft-delete/sound.mp3",
+      "sha256": "08fe143413328e7ea78afde961771e3686fb7804aaf8dabee50ef236fc690f24",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-invalid-drop",
+      "name": "无效放置",
+      "asset": "catalog/audio/uisfx-soft-invalid-drop/sound.mp3",
+      "sha256": "bba0ab991dae345723b08c3d11755a8c7c6af62b974f3826bee6bb29d5cdf1f8",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-cancel",
+      "name": "取消",
+      "asset": "catalog/audio/plinkfx-ui-cancel/sound.wav",
+      "sha256": "ada0f67817d5925d7ec160f301d3019cda5b1692ddaf72f9d0b0c7795f42dd0b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-click",
+      "name": "点击",
+      "asset": "catalog/audio/plinkfx-ui-click/sound.wav",
+      "sha256": "c8e0332bbd38baedfc82932ac12cf93d7338e629440210828c9b19c252f7471a",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-click-hard",
+      "name": "重点击",
+      "asset": "catalog/audio/plinkfx-ui-click-hard/sound.wav",
+      "sha256": "cb8e14bfbdb8581233b3bea010b0350097b4816983e458573191f068f410a79d",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-click-soft",
+      "name": "轻点击",
+      "asset": "catalog/audio/plinkfx-ui-click-soft/sound.wav",
+      "sha256": "c4cf09b03f355afe8eac5feb9a290f9caf95157174dc9901291aba62f85fdf46",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-confirm",
+      "name": "确认",
+      "asset": "catalog/audio/plinkfx-ui-confirm/sound.wav",
+      "sha256": "c59ab0addfcd81d039bfdc722a4e96154e3c1a27af3d45563d99a235b9f0e1ed",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-deny",
+      "name": "拒绝",
+      "asset": "catalog/audio/plinkfx-ui-deny/sound.wav",
+      "sha256": "766d4a178cfc1cd40df4ebaf41cd34fd73c9b346326139efbb38c98a53e51354",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-error",
+      "name": "错误",
+      "asset": "catalog/audio/plinkfx-ui-error/sound.wav",
+      "sha256": "acc2d3a89698e8fa6e8e5561ecf17b2ae8f74f5021dcd88aab873113649781ef",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-hover",
+      "name": "悬停",
+      "asset": "catalog/audio/plinkfx-ui-hover/sound.wav",
+      "sha256": "e4b91937280079a8d4210c65123daadd8c1960a97cd06e78c7c1de4c19e95679",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-message",
+      "name": "消息提示",
+      "asset": "catalog/audio/plinkfx-ui-message/sound.wav",
+      "sha256": "962194158f0cc39562a24c43e7c0435b4de2aa8e17105673ef5b3366df2a8634",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-notify",
+      "name": "通知",
+      "asset": "catalog/audio/plinkfx-ui-notify/sound.wav",
+      "sha256": "30ab591d44a916b1b15401ae020759cd9d41781287e7529623e78c80863f7574",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-plink",
+      "name": "水滴叮",
+      "asset": "catalog/audio/plinkfx-ui-plink/sound.wav",
+      "sha256": "fa3578e246dace227e649cfc55435c2aa56471e014a65c7c20700724790d4aae",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-pop",
+      "name": "弹出",
+      "asset": "catalog/audio/plinkfx-ui-pop/sound.wav",
+      "sha256": "27f16d0ac160f22cd0104ab74cd28f22f51e81297eca52ca11c3cb7ed58d4d86",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-pop-down",
+      "name": "收起",
+      "asset": "catalog/audio/plinkfx-ui-pop-down/sound.wav",
+      "sha256": "8d27ea34af058247aa3d944b25fb001be2026b844657f4a6a54d65670d77e0ec",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-question",
+      "name": "疑问",
+      "asset": "catalog/audio/plinkfx-ui-question/sound.wav",
+      "sha256": "a604a7c0502f13ab7dc739455f11c163140794e8ef3cd5af9d7a29b5aaaf7e23",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-select",
+      "name": "选择",
+      "asset": "catalog/audio/plinkfx-ui-select/sound.wav",
+      "sha256": "9588f54278a6fc7d180ff7ac3a7b3c244dc1e9c8f3e9981e4f0a5dc77b5eaa97",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-select-soft",
+      "name": "轻选择",
+      "asset": "catalog/audio/plinkfx-ui-select-soft/sound.wav",
+      "sha256": "4ded674dc4484b4a3d3cf0262cfdb32cd160a9f7c57c2e2991e100eea80d4ac0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-success",
+      "name": "成功",
+      "asset": "catalog/audio/plinkfx-ui-success/sound.wav",
+      "sha256": "22ef4638aa8c62e1aa555bf01da50effbe27018325bc45ec807d377b19901f74",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-tap",
+      "name": "轻拍",
+      "asset": "catalog/audio/plinkfx-ui-tap/sound.wav",
+      "sha256": "e0f96471d55cfa64e6a76f3ba2ca04acf9b15b2de3bac5fb4877523d7a84f0cd",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-tick",
+      "name": "刻度滴答",
+      "asset": "catalog/audio/plinkfx-ui-tick/sound.wav",
+      "sha256": "0e08cbc30c28c93f6cd6853d43a138799527bd4f2687c61b12cd12b1d4120c2c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-toggle-off",
+      "name": "开关关闭",
+      "asset": "catalog/audio/plinkfx-ui-toggle-off/sound.wav",
+      "sha256": "8e191fd45c4855f173a2507fa32a4253b9f38e4172d87257811a44eb5cdcfc73",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-toggle-on",
+      "name": "开关开启",
+      "asset": "catalog/audio/plinkfx-ui-toggle-on/sound.wav",
+      "sha256": "c6c6c00df1da8ccab5e393f4108dbacc19b70b82a766a467f644e1cc3083f55c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-trash",
+      "name": "删除",
+      "asset": "catalog/audio/plinkfx-ui-trash/sound.wav",
+      "sha256": "626bd2d20aa6bb14593484041a70d58a936eccf5b131a110e906571b3fbe9f16",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-type",
+      "name": "打字",
+      "asset": "catalog/audio/plinkfx-ui-type/sound.wav",
+      "sha256": "a2440de621cf5b56ffa8d1ee6c188bde889e1c81b8e201f864586f20743b4aa5",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-add-to-cart",
+      "name": "加入购物车",
+      "asset": "catalog/audio/uisfx-cinematic-add-to-cart/sound.mp3",
+      "sha256": "23db53c3ef29e13175341a71f47afa3ee4b38881c67fc20328b8a59f2115875b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-back",
+      "name": "返回",
+      "asset": "catalog/audio/uisfx-cinematic-back/sound.mp3",
+      "sha256": "757c70c00a0d9409344bae321f941ab1a987a8c5f4941b5f0172d10703c51095",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-blocked",
+      "name": "禁止",
+      "asset": "catalog/audio/uisfx-cinematic-blocked/sound.mp3",
+      "sha256": "1061d9724c4364373f6aa6e49ed99677a8ea153b4da98957c386f764de7b6ee7",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-cancel",
+      "name": "取消",
+      "asset": "catalog/audio/uisfx-cinematic-cancel/sound.mp3",
+      "sha256": "a09f391ce5d5006f7dcd55430b08c33a74c54049badfb87a620d4f74bd4ced75",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-check",
+      "name": "勾选",
+      "asset": "catalog/audio/uisfx-cinematic-check/sound.mp3",
+      "sha256": "a82205192b3e492b7e5dcaa82bc35e34af55f310abe2e051fcaa5fd1b94ab364",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-checkout",
+      "name": "结账",
+      "asset": "catalog/audio/uisfx-cinematic-checkout/sound.mp3",
+      "sha256": "01b131c227d70f1aebd9b910a3626c0a4bac8223c61cdcb5b4bd814dd77b7071",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-close",
+      "name": "关闭",
+      "asset": "catalog/audio/uisfx-cinematic-close/sound.mp3",
+      "sha256": "0605ba72e3ea6e725fd697f49cc9f4a6a29649839e6ac4d32e819b964b649668",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-collapse",
+      "name": "收起",
+      "asset": "catalog/audio/uisfx-cinematic-collapse/sound.mp3",
+      "sha256": "d6198aab7b68c73d80457d666b0c5ce16d41e08aae88d50895eea51aabb83f49",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-connect",
+      "name": "连接",
+      "asset": "catalog/audio/uisfx-cinematic-connect/sound.mp3",
+      "sha256": "d44f2e189a9d2b7b62517e664aa381bec84e3e8a7b26ac4afe43a5ac7407b452",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-copy",
+      "name": "复制",
+      "asset": "catalog/audio/uisfx-cinematic-copy/sound.mp3",
+      "sha256": "cd3842996b7b0ec90912ef0b3c1401b905cad4222c2184e3c810998fb2f9e54e",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-coupon",
+      "name": "优惠券",
+      "asset": "catalog/audio/uisfx-cinematic-coupon/sound.mp3",
+      "sha256": "3f64d717d218fc6e997efec9a721e5edeba7fed3ef4a0e34753b4c31bb83d40d",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-deselect",
+      "name": "取消选中",
+      "asset": "catalog/audio/uisfx-cinematic-deselect/sound.mp3",
+      "sha256": "7ac65fc187ea5eb114ffef6d9e900005caa54f85703539835d5c736f1539a007",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-disconnect",
+      "name": "断开",
+      "asset": "catalog/audio/uisfx-cinematic-disconnect/sound.mp3",
+      "sha256": "a543adc461960d78000a4a69756624197b737f61f8ef9527eec882602ab7966b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-double-click",
+      "name": "双击",
+      "asset": "catalog/audio/uisfx-cinematic-double-click/sound.mp3",
+      "sha256": "0ed468d89a41c028707e85ce26d9e6a994b7c88f0b6166a4c10dcd9680c9738a",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-error",
+      "name": "错误",
+      "asset": "catalog/audio/uisfx-cinematic-error/sound.mp3",
+      "sha256": "5c451b00bbfc2c4802900bb3fdd2e34b34e5251ed785aadd8184ae4ce03ab353",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-expand",
+      "name": "展开",
+      "asset": "catalog/audio/uisfx-cinematic-expand/sound.mp3",
+      "sha256": "c2f893e948e067078f626cb5b0bd142f9da342521529d745a3fbaa996e8f6cbf",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-focus",
+      "name": "聚焦",
+      "asset": "catalog/audio/uisfx-cinematic-focus/sound.mp3",
+      "sha256": "40c4ff2ca662744b01b7e53d2e683c0ba25daa099d2c7394c992300a48e79fe5",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-forward",
+      "name": "前进",
+      "asset": "catalog/audio/uisfx-cinematic-forward/sound.mp3",
+      "sha256": "dcc07d873d0d225ecfe921f7696ee6e440ad78722cae88e991d8b4298c6bed8b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-hover",
+      "name": "悬停",
+      "asset": "catalog/audio/uisfx-cinematic-hover/sound.mp3",
+      "sha256": "b1a98cf3da59f325497e6ebf5967452367355b661741a1ca19255a7878d9faa9",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-info",
+      "name": "提示",
+      "asset": "catalog/audio/uisfx-cinematic-info/sound.mp3",
+      "sha256": "13ec453a9bfc54c2666e2333fdcbedaf5807bc051fa50441d657c9dc1cc756df",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-lock",
+      "name": "锁定",
+      "asset": "catalog/audio/uisfx-cinematic-lock/sound.mp3",
+      "sha256": "cd528fb773987a0e784d1e222a9c23f092655e895407ae68fa78b08871222432",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-long-press",
+      "name": "长按",
+      "asset": "catalog/audio/uisfx-cinematic-long-press/sound.mp3",
+      "sha256": "cfe446de14a4fb0170c89efda2c9346a8bff6da94d2b9ae4ba6bf32e32183ecb",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-mention",
+      "name": "提及",
+      "asset": "catalog/audio/uisfx-cinematic-mention/sound.mp3",
+      "sha256": "b69034b7fdb6253ad41db34c0590129013fcd2352c3b4e04336951b49d055748",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-notification",
+      "name": "通知",
+      "asset": "catalog/audio/uisfx-cinematic-notification/sound.mp3",
+      "sha256": "f7e06987721f3150c64c599a1f56dbd9621eb979cf617ac26e52d64bbc2bd94e",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-open",
+      "name": "打开",
+      "asset": "catalog/audio/uisfx-cinematic-open/sound.mp3",
+      "sha256": "25d838e1702978c5e36ac6a5dfaddc54c679a59cb822f96f9577236e793266be",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-paste",
+      "name": "粘贴",
+      "asset": "catalog/audio/uisfx-cinematic-paste/sound.mp3",
+      "sha256": "245f82d1922bdfe813a0292471a098f86ed883f17b7552d67b5789646cdf47b2",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-pause",
+      "name": "暂停",
+      "asset": "catalog/audio/uisfx-cinematic-pause/sound.mp3",
+      "sha256": "a1bd994641e6d822dbcf6f55999d6e6f4fd1a381397c8dc69f72c9418c8381d4",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-play",
+      "name": "播放",
+      "asset": "catalog/audio/uisfx-cinematic-play/sound.mp3",
+      "sha256": "d167781baec8317624bad550f37341d2721c3391b6b505659d5d0144a25fdd0d",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-press",
+      "name": "按下",
+      "asset": "catalog/audio/uisfx-cinematic-press/sound.mp3",
+      "sha256": "ae3cfcf9f48a51b83b85af056e8e1a44ddcf23ce6d1b1ecc3ed7c52d4094540c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-purchase",
+      "name": "购买",
+      "asset": "catalog/audio/uisfx-cinematic-purchase/sound.mp3",
+      "sha256": "f855082c69506955dc5ed833da4c83aadbf90c31a5eb147a5b8910b8e77591cf",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-reaction",
+      "name": "表情回应",
+      "asset": "catalog/audio/uisfx-cinematic-reaction/sound.mp3",
+      "sha256": "d1e6c85e49c3de98204b070014e4daa269c2e6f64669c009331075ff75f79d47",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-receive",
+      "name": "接收",
+      "asset": "catalog/audio/uisfx-cinematic-receive/sound.mp3",
+      "sha256": "8b6e1a7d1d47c9c85546ddcc079414a0a12ef7c794b4975cd33d078ee7e4ec37",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-redo",
+      "name": "重做",
+      "asset": "catalog/audio/uisfx-cinematic-redo/sound.mp3",
+      "sha256": "fc39b16d9905af9bb73c698746bb15964b1f52c97d072635958009534c5a5d26",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-refund",
+      "name": "退款",
+      "asset": "catalog/audio/uisfx-cinematic-refund/sound.mp3",
+      "sha256": "af2d057a1b6e27068bec69083ddfbb9489052f1dae904d7287beee05e4514cd0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-release",
+      "name": "抬起",
+      "asset": "catalog/audio/uisfx-cinematic-release/sound.mp3",
+      "sha256": "7f145d39cdd6e9ecad89ac5d8de81b66dc65f5f645c1e7457bfb849520eb661f",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-remove-from-cart",
+      "name": "移出购物车",
+      "asset": "catalog/audio/uisfx-cinematic-remove-from-cart/sound.mp3",
+      "sha256": "498aab07e2f27a6f3ee219b3e32b25da4f4f61b4e349feb491086944e1ec1db4",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-retry",
+      "name": "重试",
+      "asset": "catalog/audio/uisfx-cinematic-retry/sound.mp3",
+      "sha256": "cf0c29ef36f8e3e7aa814634e584b3f26535aeb0554de52ae6aaf57508aae8a0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-seek",
+      "name": "跳转",
+      "asset": "catalog/audio/uisfx-cinematic-seek/sound.mp3",
+      "sha256": "33bd3676a2df18f8f075d9d1d3ccade208adb580e7bd5418b727a4db1ce91312",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-select",
+      "name": "选中",
+      "asset": "catalog/audio/uisfx-cinematic-select/sound.mp3",
+      "sha256": "f0ff1ac640c2e699658a3a52ea2c1dc5d40c18385f739caf5d963586e68e9727",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-send",
+      "name": "发送",
+      "asset": "catalog/audio/uisfx-cinematic-send/sound.mp3",
+      "sha256": "ff2deb9cde45d409de486f8e5a8cf4fe5daa27845b0407e9471979510b06f306",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-skip-next",
+      "name": "下一段",
+      "asset": "catalog/audio/uisfx-cinematic-skip-next/sound.mp3",
+      "sha256": "2c93a925e20a4bb50937dc2bfcabe77c864b0528f8dcbd9a6bfeea56f0899eca",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-skip-previous",
+      "name": "上一段",
+      "asset": "catalog/audio/uisfx-cinematic-skip-previous/sound.mp3",
+      "sha256": "67acedb545f890720e1deca7bac3e8232a5d051cad2bd6480147c9230ce4434a",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-sleep",
+      "name": "休眠",
+      "asset": "catalog/audio/uisfx-cinematic-sleep/sound.mp3",
+      "sha256": "3f10981be4dfebf3e9d44edf386398f41d7e65687bb052b19839ef4a4d29f5b4",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-success",
+      "name": "成功",
+      "asset": "catalog/audio/uisfx-cinematic-success/sound.mp3",
+      "sha256": "8690f362ad1fe1d9dcce14b1678e0bcadd1d3ac3dee7390851f433cc8f48768b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-toggle-off",
+      "name": "开关关闭",
+      "asset": "catalog/audio/uisfx-cinematic-toggle-off/sound.mp3",
+      "sha256": "982819e71125832bff67eec627a8147c4de0254e959deb1d7390cb164da5888c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-toggle-on",
+      "name": "开关开启",
+      "asset": "catalog/audio/uisfx-cinematic-toggle-on/sound.mp3",
+      "sha256": "5f2afcc7d80563dde1b6040da09eaa4214a5ca7695eaf473a7d567a6c849f676",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-typing",
+      "name": "输入中",
+      "asset": "catalog/audio/uisfx-cinematic-typing/sound.mp3",
+      "sha256": "0d6c68d0f00c830dcbb6d32de3d8b2e16928954647f64bd5b4e7eee753bb3d2d",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-uncheck",
+      "name": "取消勾选",
+      "asset": "catalog/audio/uisfx-cinematic-uncheck/sound.mp3",
+      "sha256": "2259c80762bd03e1a057eeba4197d3044102eab26d7878a12174f298bb9c224d",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-undo",
+      "name": "撤销",
+      "asset": "catalog/audio/uisfx-cinematic-undo/sound.mp3",
+      "sha256": "07e1f38d5ce303785cdc99ca17eb6ebf961fd81b544816bd38daedeff2c0bf3f",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-unlock",
+      "name": "解锁",
+      "asset": "catalog/audio/uisfx-cinematic-unlock/sound.mp3",
+      "sha256": "b1053795defce2d7ae5ffb8226eaaf3c5923ba98a29a42958320d42b8b8f318b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-volume-change",
+      "name": "调节音量",
+      "asset": "catalog/audio/uisfx-cinematic-volume-change/sound.mp3",
+      "sha256": "9bdbaa87d8dae4c201b6b6e0cb50977161a26eca789c07231f448cbd32c3e119",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-wake",
+      "name": "唤醒",
+      "asset": "catalog/audio/uisfx-cinematic-wake/sound.mp3",
+      "sha256": "a9d718c791dafd54700a66738560cedb5be4b2fe41a689c0ee0bcf8851f81b45",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-warning",
+      "name": "警告",
+      "asset": "catalog/audio/uisfx-cinematic-warning/sound.mp3",
+      "sha256": "a94898c42f3fe5505015165e1723d9dd8e295a9d74e0ca22a476182c4033d85e",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-add-to-cart",
+      "name": "加入购物车",
+      "asset": "catalog/audio/uisfx-glass-add-to-cart/sound.mp3",
+      "sha256": "149946f8310263ad6ef169876e974066052b6ab019acfbe6e3f6a871b96120be",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-back",
+      "name": "返回",
+      "asset": "catalog/audio/uisfx-glass-back/sound.mp3",
+      "sha256": "e72235c4ae2cca6b1b8160c8b18159f9edd6120255bffd5bf5aed97cdf6dbec3",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-blocked",
+      "name": "禁止",
+      "asset": "catalog/audio/uisfx-glass-blocked/sound.mp3",
+      "sha256": "599053b19aa5b36d6356a89aaa49ee66cebc638a70bab20bd46bfea363153f8e",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-cancel",
+      "name": "取消",
+      "asset": "catalog/audio/uisfx-glass-cancel/sound.mp3",
+      "sha256": "ee41cfdcbb38c8ac549f05259d27b691416b7df4128f7b4e47739599625f3102",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-check",
+      "name": "勾选",
+      "asset": "catalog/audio/uisfx-glass-check/sound.mp3",
+      "sha256": "fe96fc73f32cb31a9fe19e6837a2d6d8a87ffdc78122568aa11bb3c69b0aaca9",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-checkout",
+      "name": "结账",
+      "asset": "catalog/audio/uisfx-glass-checkout/sound.mp3",
+      "sha256": "511be92b7476942a1f73842d12102e4ad59033bad091367e61d550578bad665c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-close",
+      "name": "关闭",
+      "asset": "catalog/audio/uisfx-glass-close/sound.mp3",
+      "sha256": "4ca541cb77cf9af7473912e82f9c5002865ca1b8dc2b4e59ece03175e6c0e5f2",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-collapse",
+      "name": "收起",
+      "asset": "catalog/audio/uisfx-glass-collapse/sound.mp3",
+      "sha256": "16bfc194857d5aef3d1265198d2cbae4142cb3e68bf46375bcb8a21ef2ac5a3f",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-connect",
+      "name": "连接",
+      "asset": "catalog/audio/uisfx-glass-connect/sound.mp3",
+      "sha256": "6a5d5dfe51a33072c545617c02e4a9b1e41d062ab3b8c0ee2732ed4e281265ce",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-copy",
+      "name": "复制",
+      "asset": "catalog/audio/uisfx-glass-copy/sound.mp3",
+      "sha256": "5a32f070195416d372a311bbd81ee88f3dab27352d5b4378f89b43ac76c5fb76",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-coupon",
+      "name": "优惠券",
+      "asset": "catalog/audio/uisfx-glass-coupon/sound.mp3",
+      "sha256": "1ca49bc1b8361a4b7206d44215749c47cc298c7e939f219086f6e01074c4a1f3",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-deselect",
+      "name": "取消选中",
+      "asset": "catalog/audio/uisfx-glass-deselect/sound.mp3",
+      "sha256": "db99c0894cb8ac5a5c27865c6bfa31afd8358f7a192f443bf472bc459eb7cc0c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-disconnect",
+      "name": "断开",
+      "asset": "catalog/audio/uisfx-glass-disconnect/sound.mp3",
+      "sha256": "35d2533e3aed5f02145aabc956c1f6b2ae7a4c99d176c9d4bb0573c9ac301e52",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-double-click",
+      "name": "双击",
+      "asset": "catalog/audio/uisfx-glass-double-click/sound.mp3",
+      "sha256": "6d8bb405ad77dfe692232d611131b33adb24427d9ae876e716e2407f1e15c32f",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-error",
+      "name": "错误",
+      "asset": "catalog/audio/uisfx-glass-error/sound.mp3",
+      "sha256": "380c731be98f48cb9d3c0c76373a31ff57d90cb7b04ad76e5e0b16e73877e9c0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-expand",
+      "name": "展开",
+      "asset": "catalog/audio/uisfx-glass-expand/sound.mp3",
+      "sha256": "3f42900e7571a192ca12b63b4f2c43c825c88aed028f5650ba7a1c0a83f4a6c3",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-focus",
+      "name": "聚焦",
+      "asset": "catalog/audio/uisfx-glass-focus/sound.mp3",
+      "sha256": "0e0a920fa2953d174c7b9d8d42d013196667d95698df2d71c6c84593abc838d9",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-forward",
+      "name": "前进",
+      "asset": "catalog/audio/uisfx-glass-forward/sound.mp3",
+      "sha256": "137321394db6b61ca9faf63ac6f4bcbb6ed379c9489ea2cfc5c15d87b49ee7f6",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-hover",
+      "name": "悬停",
+      "asset": "catalog/audio/uisfx-glass-hover/sound.mp3",
+      "sha256": "0816088b2d8af62ce1e0d7cad480ca20326bb79c43c53fd64ba0fd6347cc230f",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-info",
+      "name": "提示",
+      "asset": "catalog/audio/uisfx-glass-info/sound.mp3",
+      "sha256": "410ab8c1bc19b610679b7fc117d8fcc348b8a31b024ae9a2fc35e9d1f89dc6e5",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-lock",
+      "name": "锁定",
+      "asset": "catalog/audio/uisfx-glass-lock/sound.mp3",
+      "sha256": "6bb08658e113447ad4603ab9e4d41bfb5e28646cc3a7d4d33e5aede907634f45",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-long-press",
+      "name": "长按",
+      "asset": "catalog/audio/uisfx-glass-long-press/sound.mp3",
+      "sha256": "8b1eaffa91a448679914381661ecd9b0d370a6d49f7c78ba92ea08dd0e7ecc9f",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-mention",
+      "name": "提及",
+      "asset": "catalog/audio/uisfx-glass-mention/sound.mp3",
+      "sha256": "674a89800633bf0b144708a97f9f8a2e7d50e1d148dba9742296af76740583f5",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-notification",
+      "name": "通知",
+      "asset": "catalog/audio/uisfx-glass-notification/sound.mp3",
+      "sha256": "c08113be4642a20c2e917dec6a3b490ba93424a8063326e77393f54f5c6b1cdd",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-open",
+      "name": "打开",
+      "asset": "catalog/audio/uisfx-glass-open/sound.mp3",
+      "sha256": "3653e6e2a718637a8d79a1b80e2c860c91a9724def1fbe1ddb5c141efb737f92",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-paste",
+      "name": "粘贴",
+      "asset": "catalog/audio/uisfx-glass-paste/sound.mp3",
+      "sha256": "7241ea3a11b08d9b51f134e48b481e94588a52e1e956ffde59b0e6a8eda3a856",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-pause",
+      "name": "暂停",
+      "asset": "catalog/audio/uisfx-glass-pause/sound.mp3",
+      "sha256": "8b908af4fe71671e9050f25b00b73f26a5029b6f3373a7bf84b5c308e6dd8caa",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-play",
+      "name": "播放",
+      "asset": "catalog/audio/uisfx-glass-play/sound.mp3",
+      "sha256": "dd1b50b4948f1d6d5fb9ffe79d0bbffbec12bc11c94d0dcc817349514cd47ccb",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-press",
+      "name": "按下",
+      "asset": "catalog/audio/uisfx-glass-press/sound.mp3",
+      "sha256": "cdd8612149a27209b98e2784d63b56cebdf08c85be43471ba0e6ed3bf6e087ed",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-purchase",
+      "name": "购买",
+      "asset": "catalog/audio/uisfx-glass-purchase/sound.mp3",
+      "sha256": "a17a375aafc3d6cc11b9cd6f0ed5f603a3289df7c078f9e4bf21a965d85f1acf",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-reaction",
+      "name": "表情回应",
+      "asset": "catalog/audio/uisfx-glass-reaction/sound.mp3",
+      "sha256": "f88d56795dbf6696c6a84332335a57fe797d8231114ec5876731f6de885dc97a",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-receive",
+      "name": "接收",
+      "asset": "catalog/audio/uisfx-glass-receive/sound.mp3",
+      "sha256": "2cd23f7fd78349d90e75376b893c7dfb36b005bba0ddfcf95e826a0d2d300170",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-redo",
+      "name": "重做",
+      "asset": "catalog/audio/uisfx-glass-redo/sound.mp3",
+      "sha256": "276e0401574d2693890d6210c86e4de05af6113a0bd86f5d2a42804acd1706d8",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-refund",
+      "name": "退款",
+      "asset": "catalog/audio/uisfx-glass-refund/sound.mp3",
+      "sha256": "a82380a9e8ccb22f656065bdef36c758c87d4baf8c6949b0b4fca1b22dd981eb",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-release",
+      "name": "抬起",
+      "asset": "catalog/audio/uisfx-glass-release/sound.mp3",
+      "sha256": "7820580c05c52601c81c00b0ef144134d4667d7a4330454ef37fd2d46702eb97",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-remove-from-cart",
+      "name": "移出购物车",
+      "asset": "catalog/audio/uisfx-glass-remove-from-cart/sound.mp3",
+      "sha256": "d4f3ece4286f64cd81689a2f6cf64b6b60387d92711ba6b4f0cd85d900c6ecb8",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-retry",
+      "name": "重试",
+      "asset": "catalog/audio/uisfx-glass-retry/sound.mp3",
+      "sha256": "6533c473047d3ef13444c1ec2dadc09857f668d2497a3336eec8549c2ceb29fe",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-seek",
+      "name": "跳转",
+      "asset": "catalog/audio/uisfx-glass-seek/sound.mp3",
+      "sha256": "bffbb0c7b816d4ab931c5f0bd53834557f1e1df37c6cfdbcdb86a50d1615cbb7",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-select",
+      "name": "选中",
+      "asset": "catalog/audio/uisfx-glass-select/sound.mp3",
+      "sha256": "65c88e117a6d6fa8af991282ca8cc49e7cb4704094f74e907069b4634700f590",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-send",
+      "name": "发送",
+      "asset": "catalog/audio/uisfx-glass-send/sound.mp3",
+      "sha256": "6887407c109d33ac4f7a4590920c8200f003e5d4a2587c545c6955f67ea3e35d",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-skip-next",
+      "name": "下一段",
+      "asset": "catalog/audio/uisfx-glass-skip-next/sound.mp3",
+      "sha256": "a19ec5c94dea10fb8e747ab8be5d7b90fe3a4167bb147a12f27a4bdd378de547",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-skip-previous",
+      "name": "上一段",
+      "asset": "catalog/audio/uisfx-glass-skip-previous/sound.mp3",
+      "sha256": "2af3c3a11025ae329af6bc6fc4300efff8d5ebaa8448198a4adaa793e4764119",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-sleep",
+      "name": "休眠",
+      "asset": "catalog/audio/uisfx-glass-sleep/sound.mp3",
+      "sha256": "d39f09040c03e5ba6bc40e2dfa2d37412780409a1a3d7b8c21bcd0d996020bd9",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-success",
+      "name": "成功",
+      "asset": "catalog/audio/uisfx-glass-success/sound.mp3",
+      "sha256": "c3a9ace5be630327355f43d069c1208933304583e636dc6bd595a6f547c91cdb",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-toggle-off",
+      "name": "开关关闭",
+      "asset": "catalog/audio/uisfx-glass-toggle-off/sound.mp3",
+      "sha256": "ac4b56ff438c83722ef8199d3a21ff15b1ab0964c5f56f9b576e0da1112c6936",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-toggle-on",
+      "name": "开关开启",
+      "asset": "catalog/audio/uisfx-glass-toggle-on/sound.mp3",
+      "sha256": "db49d79bb3c770c3c9a8620561565c5aff0f53128305e4d821848a8c0f800f8f",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-typing",
+      "name": "输入中",
+      "asset": "catalog/audio/uisfx-glass-typing/sound.mp3",
+      "sha256": "5d790b04e40759a84666ef02bcb9061f02818c65ae286c97eda08494db416c81",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-uncheck",
+      "name": "取消勾选",
+      "asset": "catalog/audio/uisfx-glass-uncheck/sound.mp3",
+      "sha256": "a8a1c4b33f5b81d8038b3dfe0772a45dc25b1e54d94407b4ab9815370745ea5c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-undo",
+      "name": "撤销",
+      "asset": "catalog/audio/uisfx-glass-undo/sound.mp3",
+      "sha256": "f3eb494b0f0009555ecc2ec5889d083cd75b6bda430f345ccecc489f3f9b5269",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-unlock",
+      "name": "解锁",
+      "asset": "catalog/audio/uisfx-glass-unlock/sound.mp3",
+      "sha256": "aadbe646dbe72904269d8a79f496cf8a41cd669b849bf956d6222fb31ebae2e9",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-volume-change",
+      "name": "调节音量",
+      "asset": "catalog/audio/uisfx-glass-volume-change/sound.mp3",
+      "sha256": "09b5e6dcac59b054081863c06d68a613079394b9260a378ae8f1b36fe1d69da0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-wake",
+      "name": "唤醒",
+      "asset": "catalog/audio/uisfx-glass-wake/sound.mp3",
+      "sha256": "8ed33dd59888393df341aabcca5d15175689e7bb30bb57b6000263f8868e56e8",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-warning",
+      "name": "警告",
+      "asset": "catalog/audio/uisfx-glass-warning/sound.mp3",
+      "sha256": "b8299bdb818003caf9764645208cf55a7b2aace206adbbc0a343e9f542af8f29",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-add-to-cart",
+      "name": "加入购物车",
+      "asset": "catalog/audio/uisfx-minimal-add-to-cart/sound.mp3",
+      "sha256": "34f79c04c62222bd684ebe7f64331ebc0864563897343bd1cf1182380476d553",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-back",
+      "name": "返回",
+      "asset": "catalog/audio/uisfx-minimal-back/sound.mp3",
+      "sha256": "9d672b78b07e61304e93906296c4362d3ccd86ba4935fe648250934f29973c92",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-blocked",
+      "name": "禁止",
+      "asset": "catalog/audio/uisfx-minimal-blocked/sound.mp3",
+      "sha256": "67ef865f086dbdc9a07f4f790e4ab6af04fc57b49120bd74c3d3e3475921835a",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-cancel",
+      "name": "取消",
+      "asset": "catalog/audio/uisfx-minimal-cancel/sound.mp3",
+      "sha256": "c0dec6f69c1f948dfbc4dc4705b9c5ac4ee0e6a4064d22555eb721ea33e1ffdb",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-check",
+      "name": "勾选",
+      "asset": "catalog/audio/uisfx-minimal-check/sound.mp3",
+      "sha256": "a4d0a3088472c32590a54796726bf532e4924594e16c5f6393adb918b519cb58",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-checkout",
+      "name": "结账",
+      "asset": "catalog/audio/uisfx-minimal-checkout/sound.mp3",
+      "sha256": "d8d9ccc6982677e67a7bbf7a6c9cca222af50a724ce3351f5a30432fd56a2b46",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-close",
+      "name": "关闭",
+      "asset": "catalog/audio/uisfx-minimal-close/sound.mp3",
+      "sha256": "e5a053853f24b3e510f27987417d6efa922f54e9418a51e56e9647839fee82c8",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-collapse",
+      "name": "收起",
+      "asset": "catalog/audio/uisfx-minimal-collapse/sound.mp3",
+      "sha256": "3e63a7657ba97d14d6317923776ca664dce5a4d9616a72f94b31abfcb869364a",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-connect",
+      "name": "连接",
+      "asset": "catalog/audio/uisfx-minimal-connect/sound.mp3",
+      "sha256": "3b0b086feb76ce9520e2f3074c49a97128c6b8a3aad780479aaf65ee494ec41d",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-copy",
+      "name": "复制",
+      "asset": "catalog/audio/uisfx-minimal-copy/sound.mp3",
+      "sha256": "1d7f131ef36c56d17c03cd7e4a66e6e77831884a06ce00bc717b829665e0fbb3",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-coupon",
+      "name": "优惠券",
+      "asset": "catalog/audio/uisfx-minimal-coupon/sound.mp3",
+      "sha256": "ade55fdd4a22119af56f53e4653e05d2a9000c3a7eff6edba6e2d08d0602c030",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-deselect",
+      "name": "取消选中",
+      "asset": "catalog/audio/uisfx-minimal-deselect/sound.mp3",
+      "sha256": "fd33da37821242aa6fbb7f618a56a04ff7135b70e0cfa22169ee6b2c49186a19",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-disconnect",
+      "name": "断开",
+      "asset": "catalog/audio/uisfx-minimal-disconnect/sound.mp3",
+      "sha256": "6f7f0b7e869203b64ef2296428fc0f74c02139312bc3e24d62b96ae2fc27b0e0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-double-click",
+      "name": "双击",
+      "asset": "catalog/audio/uisfx-minimal-double-click/sound.mp3",
+      "sha256": "1f1b6b34ab82e81d4ac1742e67b9c54ac9acfad8117f5cb177f97ede26a803f3",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-error",
+      "name": "错误",
+      "asset": "catalog/audio/uisfx-minimal-error/sound.mp3",
+      "sha256": "e1f8081f06afdef4ce04b4a40ae16540362337c5785b08b7e3320bd69cc8843b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-expand",
+      "name": "展开",
+      "asset": "catalog/audio/uisfx-minimal-expand/sound.mp3",
+      "sha256": "bba0484bc932612d9507b44960849e50d63e4a8baf52bcefc01e4e074f4f5808",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-focus",
+      "name": "聚焦",
+      "asset": "catalog/audio/uisfx-minimal-focus/sound.mp3",
+      "sha256": "c63c46114051adb8236c023d71b9e9876dc53db12d60033557e42e73ce603def",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-forward",
+      "name": "前进",
+      "asset": "catalog/audio/uisfx-minimal-forward/sound.mp3",
+      "sha256": "d70ba1e2d62df47f693b36104d5e8ad64f77ab1d2e9b4d6daf6c1e2bee8a330e",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-hover",
+      "name": "悬停",
+      "asset": "catalog/audio/uisfx-minimal-hover/sound.mp3",
+      "sha256": "6deaa58d725eb85f7540c6e18dae80c08190c4b3784b8d42aa83b019edf6319c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-info",
+      "name": "提示",
+      "asset": "catalog/audio/uisfx-minimal-info/sound.mp3",
+      "sha256": "bc83bf10699583273b53df020ecee03a9bb84a6cd0975235784b18c04d34698d",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-lock",
+      "name": "锁定",
+      "asset": "catalog/audio/uisfx-minimal-lock/sound.mp3",
+      "sha256": "f43b100130e035d549afe816b1f20218507e88b4ac54019d80858e94ade78bba",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-long-press",
+      "name": "长按",
+      "asset": "catalog/audio/uisfx-minimal-long-press/sound.mp3",
+      "sha256": "728e9faf7b68d45d94089f0642710d7b39f4e5c5dfd79de4e6266e6b37a74d40",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-mention",
+      "name": "提及",
+      "asset": "catalog/audio/uisfx-minimal-mention/sound.mp3",
+      "sha256": "003e56f3519384cb795a1f6c7acbad607cdee2eb1c65e35a7b3b4ae78540e512",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-notification",
+      "name": "通知",
+      "asset": "catalog/audio/uisfx-minimal-notification/sound.mp3",
+      "sha256": "632c7f497b0ab3dfa2eb7ca048ded2855f7190c3352e17e948a435f4df2bb288",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-open",
+      "name": "打开",
+      "asset": "catalog/audio/uisfx-minimal-open/sound.mp3",
+      "sha256": "e0d9bdfd602e4aa1e3456afc79dbe3ff2388584e26254ad9354f8b3d5c4dabfa",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-paste",
+      "name": "粘贴",
+      "asset": "catalog/audio/uisfx-minimal-paste/sound.mp3",
+      "sha256": "718a24b75fc1b4305db907b77737a5ef8bb9fb7c7c6c0bc46f00ed378dd02c25",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-pause",
+      "name": "暂停",
+      "asset": "catalog/audio/uisfx-minimal-pause/sound.mp3",
+      "sha256": "f9ad90b7e747d115aead9e1d150339b5f9d9712050a0190b6580f5bdc6b2d532",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-play",
+      "name": "播放",
+      "asset": "catalog/audio/uisfx-minimal-play/sound.mp3",
+      "sha256": "03c51b09c342a0fef9ebf7d5d152f7ee513b6581ac49be74775fc9ed33753cfb",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-press",
+      "name": "按下",
+      "asset": "catalog/audio/uisfx-minimal-press/sound.mp3",
+      "sha256": "d3de9c403511a1ee7e8c2877abb00f4718105d1c5dd8c15d115db49fc5a01aa0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-purchase",
+      "name": "购买",
+      "asset": "catalog/audio/uisfx-minimal-purchase/sound.mp3",
+      "sha256": "3bf3c89b68196c8595f539a7a35762c4af84115db836021b0a41abbe92c6dc56",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-reaction",
+      "name": "表情回应",
+      "asset": "catalog/audio/uisfx-minimal-reaction/sound.mp3",
+      "sha256": "aa1c044e4bfd0cb53803d84c46e55103eebebb12b34223b979776b1a4b73e048",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-receive",
+      "name": "接收",
+      "asset": "catalog/audio/uisfx-minimal-receive/sound.mp3",
+      "sha256": "11040311c76b569d6d052611ed2bf4931c0d7a69e49da0aed461d78ca1702780",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-redo",
+      "name": "重做",
+      "asset": "catalog/audio/uisfx-minimal-redo/sound.mp3",
+      "sha256": "14dd52f212042d7fd0361670f176b04560f79be04889ea4f3cda44629f179fd8",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-refund",
+      "name": "退款",
+      "asset": "catalog/audio/uisfx-minimal-refund/sound.mp3",
+      "sha256": "23b4f5035648d0f454237a752d05b532e2fbe8b64b710a26e39584022db7ed98",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-release",
+      "name": "抬起",
+      "asset": "catalog/audio/uisfx-minimal-release/sound.mp3",
+      "sha256": "24e92df0049a1966576f7c7526e595d753b17e92472cc4e57f4dcf7dda037fcb",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-remove-from-cart",
+      "name": "移出购物车",
+      "asset": "catalog/audio/uisfx-minimal-remove-from-cart/sound.mp3",
+      "sha256": "2d614cff4b8165c23b1effcd39e85b24d36715c99f8dd0ec273f4a62c340147d",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-retry",
+      "name": "重试",
+      "asset": "catalog/audio/uisfx-minimal-retry/sound.mp3",
+      "sha256": "9cebff0dc53cb59ce59d2444cca47396df7bdbf503aff421cde9c135e578a8d1",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-seek",
+      "name": "跳转",
+      "asset": "catalog/audio/uisfx-minimal-seek/sound.mp3",
+      "sha256": "6b5e806c7bad636df3f3331c8591e567fe760068efb1712fd9aaf178be14000e",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-select",
+      "name": "选中",
+      "asset": "catalog/audio/uisfx-minimal-select/sound.mp3",
+      "sha256": "4800158d8879420358e003bece28c83bfb80c4e70d78c398ee2f39bfed6bd92d",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-send",
+      "name": "发送",
+      "asset": "catalog/audio/uisfx-minimal-send/sound.mp3",
+      "sha256": "7290789905405d0d6d0caa7cb36edec18e9736934e107e3d03dbdfd9003ef71e",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-skip-next",
+      "name": "下一段",
+      "asset": "catalog/audio/uisfx-minimal-skip-next/sound.mp3",
+      "sha256": "a3764253beccc35783627dc6e031f4174b5bebde07f68e91bfe3c774403216d3",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-skip-previous",
+      "name": "上一段",
+      "asset": "catalog/audio/uisfx-minimal-skip-previous/sound.mp3",
+      "sha256": "279bfedd12459a9e881f582cc95d76ee8b0b61e6353f7eb1ace75637e2c040ea",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-sleep",
+      "name": "休眠",
+      "asset": "catalog/audio/uisfx-minimal-sleep/sound.mp3",
+      "sha256": "7707ed2dfa49777a3eb634caf59f94adfbe9a2d18ba54229f846eb8d733cc517",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-success",
+      "name": "成功",
+      "asset": "catalog/audio/uisfx-minimal-success/sound.mp3",
+      "sha256": "67d8b59d7f5466179e79fe4aa93486444cd7db44f98b844e26d3e53643459196",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-toggle-off",
+      "name": "开关关闭",
+      "asset": "catalog/audio/uisfx-minimal-toggle-off/sound.mp3",
+      "sha256": "7f3b9294d2ae80049d8936292085b6665bfb6abb885d62bdf41da69e56310077",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-toggle-on",
+      "name": "开关开启",
+      "asset": "catalog/audio/uisfx-minimal-toggle-on/sound.mp3",
+      "sha256": "3ff2ade53a149e734990f10bedf5d4faa457febc7695d9323377185dc79a58ca",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-typing",
+      "name": "输入中",
+      "asset": "catalog/audio/uisfx-minimal-typing/sound.mp3",
+      "sha256": "16175e0eb3c4cd7930b0b6b0a318661bae7fe1657b31d94565adf7231cb89169",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-uncheck",
+      "name": "取消勾选",
+      "asset": "catalog/audio/uisfx-minimal-uncheck/sound.mp3",
+      "sha256": "c520e8143ee3431529c02de5b5cd965759cfafd5c42e4e608b973d0c84906fe1",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-undo",
+      "name": "撤销",
+      "asset": "catalog/audio/uisfx-minimal-undo/sound.mp3",
+      "sha256": "52a90c43a2c9eddb6124d548a9f78ec9235cdeb732fd1dd3e898908410acbfe6",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-unlock",
+      "name": "解锁",
+      "asset": "catalog/audio/uisfx-minimal-unlock/sound.mp3",
+      "sha256": "8b14b1a3a384b048d0a6e3d4238d56905f01f7870d6b191babdaa4d937e07fe9",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-volume-change",
+      "name": "调节音量",
+      "asset": "catalog/audio/uisfx-minimal-volume-change/sound.mp3",
+      "sha256": "e74fe033c6963c68bc818dc8a124a13763429128f5c7932e987f57bab0e7600a",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-wake",
+      "name": "唤醒",
+      "asset": "catalog/audio/uisfx-minimal-wake/sound.mp3",
+      "sha256": "b4510fb3f257926dd28e6eec0c4a6260480713ae6f55ae759edb0dadb0d20180",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-warning",
+      "name": "警告",
+      "asset": "catalog/audio/uisfx-minimal-warning/sound.mp3",
+      "sha256": "61157399c2f92cabc0f891d3007ee6ef031f90c4164d9ad8ae960f6532a4921b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-add-to-cart",
+      "name": "加入购物车",
+      "asset": "catalog/audio/uisfx-soft-add-to-cart/sound.mp3",
+      "sha256": "712e97ca4a5d4a73f59fb3496ac2e4b69db17e8b886ed2272f2f20a064b995b6",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-back",
+      "name": "返回",
+      "asset": "catalog/audio/uisfx-soft-back/sound.mp3",
+      "sha256": "88269dd0c42bc0ab0f29e387732607dde8afcfc11de5a37df557c68e40904110",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-blocked",
+      "name": "禁止",
+      "asset": "catalog/audio/uisfx-soft-blocked/sound.mp3",
+      "sha256": "65b7222938916632cbee70f47b6ac64c86f64f8cb1eb26831d6c18df523add04",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-cancel",
+      "name": "取消",
+      "asset": "catalog/audio/uisfx-soft-cancel/sound.mp3",
+      "sha256": "ec768dc911ddd01ce165c6ff9e10cd86eb52d83ab2deff55db3b9fe50e52bf94",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-check",
+      "name": "勾选",
+      "asset": "catalog/audio/uisfx-soft-check/sound.mp3",
+      "sha256": "14a88ff8219a48bb244449198606b49f85bfb7665f6e058ad5e69041a4fa46b2",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-checkout",
+      "name": "结账",
+      "asset": "catalog/audio/uisfx-soft-checkout/sound.mp3",
+      "sha256": "3565857d9c8d135b9a699ae0124f47f914afa8469b060f6edec056c72f5e6530",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-close",
+      "name": "关闭",
+      "asset": "catalog/audio/uisfx-soft-close/sound.mp3",
+      "sha256": "7a8b6f9a2e284bbebff0de5da34d627ca8cd027c7bba8aa9e98209bfb33f0199",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-collapse",
+      "name": "收起",
+      "asset": "catalog/audio/uisfx-soft-collapse/sound.mp3",
+      "sha256": "b819d501334bfce1ba6f51dd71988d0d3ddd9f34ecf65c7aa979176209a626f6",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-connect",
+      "name": "连接",
+      "asset": "catalog/audio/uisfx-soft-connect/sound.mp3",
+      "sha256": "d96a368e90afd75f109749be0a9088fc1a5ebdb78ba36ec186911b3c2408a101",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-copy",
+      "name": "复制",
+      "asset": "catalog/audio/uisfx-soft-copy/sound.mp3",
+      "sha256": "733ff35286dc6201b6eb3f42ec762b872bbd3e6952c975d97eaffda85d5db680",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-coupon",
+      "name": "优惠券",
+      "asset": "catalog/audio/uisfx-soft-coupon/sound.mp3",
+      "sha256": "7cb2044d36f347885b84600bad766bef743d1188d91f709694bc02dd0e8cace5",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-deselect",
+      "name": "取消选中",
+      "asset": "catalog/audio/uisfx-soft-deselect/sound.mp3",
+      "sha256": "804dda61502269cf5bd2156d97f7a3ec2510eafb663f4e2b4bd42ad347f911ec",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-disconnect",
+      "name": "断开",
+      "asset": "catalog/audio/uisfx-soft-disconnect/sound.mp3",
+      "sha256": "d839c5526f90a3f55d79a567dda16bdf9540d432372f9ab5bc0bac71b9474fcf",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-double-click",
+      "name": "双击",
+      "asset": "catalog/audio/uisfx-soft-double-click/sound.mp3",
+      "sha256": "42ab29916c6b230168122ea31dcfd78e95ce2e88cb17042f17e674f9b13aa796",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-error",
+      "name": "错误",
+      "asset": "catalog/audio/uisfx-soft-error/sound.mp3",
+      "sha256": "29b6dcd8449410eb7630933738750040aa69857e9efef7a3665330b9c45977ae",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-expand",
+      "name": "展开",
+      "asset": "catalog/audio/uisfx-soft-expand/sound.mp3",
+      "sha256": "a3f7288ad99ff79fa41b857e2ef5c1599d6a4fafc2912af80c06468c386d05d3",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-focus",
+      "name": "聚焦",
+      "asset": "catalog/audio/uisfx-soft-focus/sound.mp3",
+      "sha256": "1df7e6c8821d324345ea9306ab0741aa6ec4d74dd6faa443a9e95930e4796335",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-forward",
+      "name": "前进",
+      "asset": "catalog/audio/uisfx-soft-forward/sound.mp3",
+      "sha256": "b15ee817f7c25c4165905896ff777967822505cac488817cc59794017a32676b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-hover",
+      "name": "悬停",
+      "asset": "catalog/audio/uisfx-soft-hover/sound.mp3",
+      "sha256": "b6d08d02f73bdd0d577372ba05ded98f4be2523f3fec9d36ae8bc2ee0637ad45",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-info",
+      "name": "提示",
+      "asset": "catalog/audio/uisfx-soft-info/sound.mp3",
+      "sha256": "f47c4015c9e6a11d886f05b469aa4b77505a0bcf763bbbb110d403439f518136",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-lock",
+      "name": "锁定",
+      "asset": "catalog/audio/uisfx-soft-lock/sound.mp3",
+      "sha256": "e07952255f67a938cfebf2f7371ec3d0947ff20cc4ce273a3b792e6a5284ca4b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-long-press",
+      "name": "长按",
+      "asset": "catalog/audio/uisfx-soft-long-press/sound.mp3",
+      "sha256": "646f4685f55b97acf08885119c27a2c645322e4886b71a6fbe00f308f9325958",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-mention",
+      "name": "提及",
+      "asset": "catalog/audio/uisfx-soft-mention/sound.mp3",
+      "sha256": "9971c66a7b84a82209daf4b01dd22f2fb7f543b3a8cf3c0ba7e74ed62895bf90",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-notification",
+      "name": "通知",
+      "asset": "catalog/audio/uisfx-soft-notification/sound.mp3",
+      "sha256": "1b5fb39e56f47d5d8538d7bd0bccfb85b8dd96786bbe80ae9b1463eb3bd4cbfa",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-open",
+      "name": "打开",
+      "asset": "catalog/audio/uisfx-soft-open/sound.mp3",
+      "sha256": "e7cd24beb3a6a873afb05df2dae5eb128dc6e5d47680892b57dd2ccde7799d00",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-paste",
+      "name": "粘贴",
+      "asset": "catalog/audio/uisfx-soft-paste/sound.mp3",
+      "sha256": "fc5b6f5d32c2bd019362c80e098e6d41568d3ae1d0e9946c036df5fd3705f789",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-pause",
+      "name": "暂停",
+      "asset": "catalog/audio/uisfx-soft-pause/sound.mp3",
+      "sha256": "a7f58577a7e82bc17d844178eafe172296e1aae6aebb40d788d49fd99d8b0180",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-play",
+      "name": "播放",
+      "asset": "catalog/audio/uisfx-soft-play/sound.mp3",
+      "sha256": "3194330a044bb814b7eb71c0576fac7bb4a8be1482ababa26ef9e9a9929ee24d",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-press",
+      "name": "按下",
+      "asset": "catalog/audio/uisfx-soft-press/sound.mp3",
+      "sha256": "2b566d534059ed2928a02f2856a4e4265e86cb9f3e6c0f863c1591de21bd8bad",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-purchase",
+      "name": "购买",
+      "asset": "catalog/audio/uisfx-soft-purchase/sound.mp3",
+      "sha256": "39d77845c745c15997fcd7a8a33e8f83a2406b12ee22062ff039783e9232ce94",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-reaction",
+      "name": "表情回应",
+      "asset": "catalog/audio/uisfx-soft-reaction/sound.mp3",
+      "sha256": "cedb79e5d4a17a2edb9d4dd2ae54e1242ad7fabf72919f22a6cd81458a7d7185",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-receive",
+      "name": "接收",
+      "asset": "catalog/audio/uisfx-soft-receive/sound.mp3",
+      "sha256": "35f2ea99ddf959dca37baace5899db3e1838cae32af560f32b0326e7cb087308",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-redo",
+      "name": "重做",
+      "asset": "catalog/audio/uisfx-soft-redo/sound.mp3",
+      "sha256": "e68b3046c034ba402b6d786b22719e5e02aef8288b056245c7919a41e9678a38",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-refund",
+      "name": "退款",
+      "asset": "catalog/audio/uisfx-soft-refund/sound.mp3",
+      "sha256": "f8b8ad97575233187034c1a98c986a47a6619e29b174e23978edce71d00501be",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-release",
+      "name": "抬起",
+      "asset": "catalog/audio/uisfx-soft-release/sound.mp3",
+      "sha256": "353fcff38a60bea2dbddd5e574dd55219e52f31195c5a9dcd18ca490219204f8",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-remove-from-cart",
+      "name": "移出购物车",
+      "asset": "catalog/audio/uisfx-soft-remove-from-cart/sound.mp3",
+      "sha256": "6e6ef28e2b734c81feea31f77039e55b9315066abde67a8031d5d7850bb777d7",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-retry",
+      "name": "重试",
+      "asset": "catalog/audio/uisfx-soft-retry/sound.mp3",
+      "sha256": "b63ad48b6bbc0000570381235a1c5dc3760d1cde2c8e46e30a167c05c48cf4d9",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-seek",
+      "name": "跳转",
+      "asset": "catalog/audio/uisfx-soft-seek/sound.mp3",
+      "sha256": "98407292529154aea4df513bfdf32f76911cbf5fed5c0339c8843a9c5f845322",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-select",
+      "name": "选中",
+      "asset": "catalog/audio/uisfx-soft-select/sound.mp3",
+      "sha256": "b8c344f67ebb38a3e150b3d5e7883c09ebde5299332779e5d23987afb8ed95a7",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-send",
+      "name": "发送",
+      "asset": "catalog/audio/uisfx-soft-send/sound.mp3",
+      "sha256": "31b661f912077904244dd37e00104fc94a66b8c489b50b229b419f99c7a7ce18",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-skip-next",
+      "name": "下一段",
+      "asset": "catalog/audio/uisfx-soft-skip-next/sound.mp3",
+      "sha256": "3c63474f278c1e541824810c62c01fcfb4522f41a47c9366df16da4c611938f4",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-skip-previous",
+      "name": "上一段",
+      "asset": "catalog/audio/uisfx-soft-skip-previous/sound.mp3",
+      "sha256": "51dac3a9988b6427cc43d25c0a379cfb06ef334721598a77e044c823f77fc9b2",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-sleep",
+      "name": "休眠",
+      "asset": "catalog/audio/uisfx-soft-sleep/sound.mp3",
+      "sha256": "60ddac66175dfdeeb2b3f856bdce2fcc60ba19513a7cc2d60e89c6b2eaf70460",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-success",
+      "name": "成功",
+      "asset": "catalog/audio/uisfx-soft-success/sound.mp3",
+      "sha256": "bfcd51487842cc66561728099110f23ff6538c1a8a12436204701b04b37c212c",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-toggle-off",
+      "name": "开关关闭",
+      "asset": "catalog/audio/uisfx-soft-toggle-off/sound.mp3",
+      "sha256": "d15676ed7a7896e5240ee8e478c3f665dfb8ba93e61cf6a7a0759332840bf835",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-toggle-on",
+      "name": "开关开启",
+      "asset": "catalog/audio/uisfx-soft-toggle-on/sound.mp3",
+      "sha256": "6af322e5fdacdad2dfd3add388446c46e4d2079e10fa887aae89b6de8e78f5c4",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-typing",
+      "name": "输入中",
+      "asset": "catalog/audio/uisfx-soft-typing/sound.mp3",
+      "sha256": "03a280834e4769dd43a3475ddf32146481d8fbaaf676a6103f9f3dd97a54f775",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-uncheck",
+      "name": "取消勾选",
+      "asset": "catalog/audio/uisfx-soft-uncheck/sound.mp3",
+      "sha256": "30493ef87b37d7a6f927403851411a62bc5ad04812769ae9707ef3ed8179fed0",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-undo",
+      "name": "撤销",
+      "asset": "catalog/audio/uisfx-soft-undo/sound.mp3",
+      "sha256": "a41e59b7ee3aa31f0b82d141437a101a92053fe5a124eb657917001ef8c1e13b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-unlock",
+      "name": "解锁",
+      "asset": "catalog/audio/uisfx-soft-unlock/sound.mp3",
+      "sha256": "6d390dc7e6fbd3894aeefef9683232e78777d12ee2ebb880f5e08692cfff4b40",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-volume-change",
+      "name": "调节音量",
+      "asset": "catalog/audio/uisfx-soft-volume-change/sound.mp3",
+      "sha256": "0c2350d13d62b47baf0a2b588729ca80e85111757be389e36e22d1587a2b752b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-wake",
+      "name": "唤醒",
+      "asset": "catalog/audio/uisfx-soft-wake/sound.mp3",
+      "sha256": "be95c39d8994afdce09b6336efcc9754ce685457573e6975eab7a75520352b2e",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-warning",
+      "name": "警告",
+      "asset": "catalog/audio/uisfx-soft-warning/sound.mp3",
+      "sha256": "b9b758cc5cf08be12f152b1a8067931d9e01719469595f22a813872ed6c6e381",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-drag-start",
+      "name": "拾起",
+      "asset": "catalog/audio/plinkfx-ui-drag-start/sound.wav",
+      "sha256": "de27b64ba9ef9ebe376cf4eddf307220a9b25103974ddeb892da3c64eaba1c53",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-drop",
+      "name": "放下",
+      "asset": "catalog/audio/plinkfx-ui-drop/sound.wav",
+      "sha256": "ab09eccfecc7e14663eefd938bd7c0cde3f0bcf278a21d4f552b75aec4aeb55e",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-maximize",
+      "name": "最大化",
+      "asset": "catalog/audio/plinkfx-ui-maximize/sound.wav",
+      "sha256": "835d2a8e7eabfc96ddbc261fe69c0215e902d7a2fb8ed06d950ab31c04ef4217",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-menu-close",
+      "name": "菜单关闭",
+      "asset": "catalog/audio/plinkfx-ui-menu-close/sound.wav",
+      "sha256": "b888bc69474f281421fd868e3b1f6a44888bdd7db58429441a17f0d18bc97a57",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-menu-open",
+      "name": "菜单打开",
+      "asset": "catalog/audio/plinkfx-ui-menu-open/sound.wav",
+      "sha256": "970a62867d7178b8f777708ba595e87fc798c172204c088f3a4a7978b69b56a8",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-message-send",
+      "name": "发送消息",
+      "asset": "catalog/audio/plinkfx-ui-message-send/sound.wav",
+      "sha256": "7caf44664d38f0f5ec275212135e57b6960193fce0766392c30e62a888094967",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-minimize",
+      "name": "最小化",
+      "asset": "catalog/audio/plinkfx-ui-minimize/sound.wav",
+      "sha256": "00ada10c8359b9031e2ba71176f32e38945e2ddb19007ffbc40252b5e2a1c012",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-page-turn",
+      "name": "翻页",
+      "asset": "catalog/audio/plinkfx-ui-page-turn/sound.wav",
+      "sha256": "1664cdc809e850219c32fa55411fd33a5c5833c7e51c67129640fa73b6740d88",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.plinkfx-ui-swipe",
+      "name": "滑动",
+      "asset": "catalog/audio/plinkfx-ui-swipe/sound.wav",
+      "sha256": "d157b3f5e401d5385ba29189d3d2ee74513683f34666eaa32388774bb768652e",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-drag-start",
+      "name": "开始拖拽",
+      "asset": "catalog/audio/uisfx-cinematic-drag-start/sound.mp3",
+      "sha256": "bb7bcc0623ce400b6d6a952a1d1cabf85a95348c03c63baf29c9dd898b5dea6b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-drop",
+      "name": "放下",
+      "asset": "catalog/audio/uisfx-cinematic-drop/sound.mp3",
+      "sha256": "892a72d820b8b9ee753128690cdd9c708b92d82fe3284fc9ebf2abbe36584afe",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-reorder",
+      "name": "重排序",
+      "asset": "catalog/audio/uisfx-cinematic-reorder/sound.mp3",
+      "sha256": "1cba87d8cf01e80ab92a54c61b48368a196eb6ac7b50d010febed005b56b818b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-snap",
+      "name": "吸附",
+      "asset": "catalog/audio/uisfx-cinematic-snap/sound.mp3",
+      "sha256": "8cac1259f884a8b3e6eb0a6fd8c6291ffe367885d44bdc39955b7f269845dbfe",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-cinematic-swipe",
+      "name": "滑动",
+      "asset": "catalog/audio/uisfx-cinematic-swipe/sound.mp3",
+      "sha256": "acfaa63303f4eed23ba7b1865acc0658a91241e188380ca94657cf9188dcd100",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-drag-start",
+      "name": "开始拖拽",
+      "asset": "catalog/audio/uisfx-glass-drag-start/sound.mp3",
+      "sha256": "877d6f0dfef65857e83af21777e8ba24822c562b851095619c7c059dcd798a8b",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-drop",
+      "name": "放下",
+      "asset": "catalog/audio/uisfx-glass-drop/sound.mp3",
+      "sha256": "bb92f3e23b59d88b177e6835d652aea1fdb93117bf632b56a2bd79ffd0d68584",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-reorder",
+      "name": "重排序",
+      "asset": "catalog/audio/uisfx-glass-reorder/sound.mp3",
+      "sha256": "eb9b64d3c43deb414be259253127c75a017e4487dfb02f703fb3973b4088980a",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-snap",
+      "name": "吸附",
+      "asset": "catalog/audio/uisfx-glass-snap/sound.mp3",
+      "sha256": "f940d8522919eb4d57113474b35da0d2c50eb76b989a81a3a0c424a1962a4099",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-glass-swipe",
+      "name": "滑动",
+      "asset": "catalog/audio/uisfx-glass-swipe/sound.mp3",
+      "sha256": "813e81cbe5a75f5ac5cbb23a65e21e9b4042b0c0c50856dbcde1877b690a6b83",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-drag-start",
+      "name": "开始拖拽",
+      "asset": "catalog/audio/uisfx-minimal-drag-start/sound.mp3",
+      "sha256": "c415a88450ed109731203adf9120b6bd77d771d9b992776fff881b145513cc94",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-drop",
+      "name": "放下",
+      "asset": "catalog/audio/uisfx-minimal-drop/sound.mp3",
+      "sha256": "40f9431b1818853b39567be20ad1d90703f0a8bfd0bab4b5ba84306760b9df50",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-reorder",
+      "name": "重排序",
+      "asset": "catalog/audio/uisfx-minimal-reorder/sound.mp3",
+      "sha256": "83b0c95b1e1a55ffc998e727bb649815d42641d276d81e134b60564d3040cc31",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-snap",
+      "name": "吸附",
+      "asset": "catalog/audio/uisfx-minimal-snap/sound.mp3",
+      "sha256": "19ca548d34f965fef653efd316697c0069ad10f184c0bbc5358ee3920b05a1af",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-minimal-swipe",
+      "name": "滑动",
+      "asset": "catalog/audio/uisfx-minimal-swipe/sound.mp3",
+      "sha256": "a1889f6b09c4db434638a71f3a08dd52efaaaa8cff74e65affb89388068198ae",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-drag-start",
+      "name": "开始拖拽",
+      "asset": "catalog/audio/uisfx-soft-drag-start/sound.mp3",
+      "sha256": "1eb527255bc32a5f94b46a6074759951004ef8c8df05c51871d412fd927683db",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-drop",
+      "name": "放下",
+      "asset": "catalog/audio/uisfx-soft-drop/sound.mp3",
+      "sha256": "8bc3acc05ec1a7290c7a19253665511c9b158850542bdc1f165b2a4052b0f7a8",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-reorder",
+      "name": "重排序",
+      "asset": "catalog/audio/uisfx-soft-reorder/sound.mp3",
+      "sha256": "57aa4660001537939ea649362a4336d99267c141c300a59968ee1055f909ac8a",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-snap",
+      "name": "吸附",
+      "asset": "catalog/audio/uisfx-soft-snap/sound.mp3",
+      "sha256": "6fb811f4121faa2fca07fba5143cad03045cb10b1d44f6bf30ed6306f6c96f40",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "audio.uisfx-soft-swipe",
+      "name": "滑动",
+      "asset": "catalog/audio/uisfx-soft-swipe/sound.mp3",
+      "sha256": "a27be633b597f1ae65f951e97cdebb4707f3f53d23bfacfb2fc1ee1b9c936ac2",
+      "license": "CC0-1.0"
+    }
+  ]
+}
